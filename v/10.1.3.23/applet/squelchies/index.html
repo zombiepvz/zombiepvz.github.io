@@ -1,0 +1,966 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+
+
+
+
+<html>
+
+<head>
+	
+	
+	
+
+
+
+
+<script title="Google analytics">
+
+    window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};
+    ga.l=+new Date;
+
+    var pogo = pogo || {};
+    pogo.ga = pogo.ga || {};
+    pogo.ga.ec = pogo.ga.ec || {};
+
+    pogo.ga.create = function(account, fields) {
+        ga('create', account, 'auto', fields);
+    };
+
+    pogo.ga.require = function(plugin) {
+        ga('require', plugin);
+    };
+
+    pogo.ga.setPage = function(page) {
+        ga('set', 'page', page);
+    };
+
+    pogo.ga.setCustomDimension = function(key, value) {
+        ga('set', key, value);
+    };
+
+    pogo.ga.sendEvent = function(category, action, label, value, fields) {
+        ga('send', 'event', category && category.toLowerCase(), action && action.toLowerCase(), label && label.toLowerCase(), value, fields);
+    };
+
+    pogo.ga.sendPageView = function(pageName) {
+        if(pageName )
+        {
+            ga('set', 'page', pageName);
+        }
+        ga('send', 'pageview');
+    };
+
+    pogo.ga.sendImpression = function(intcmp) {
+        /*ga('ec:addPromo', {
+            'id': intcmp,
+            'name': intcmp
+        });
+        pogo.ga.sendEvent('internal promotions', 'impression');*/
+    };
+
+    pogo.ga.sendSocial = function(category, action, label) {
+        ga('send', 'social', category, action, label);
+    };
+
+    pogo.ga.trackError = function(message, stackTrace) {
+        message = message.replace(/\r\n|\r|\n/g, '\\n');
+        if(stackTrace) { // imasdk player has errors with no stack trace
+            stackTrace = stackTrace.replace(/\r\n|\r|\n/g, '\\n');
+        }
+        pogo.ga.sendEvent('javascript error', message, stackTrace);
+    };
+
+    pogo.ga.ec.addToCart = function (data) {
+        if(data.products)
+        {
+            var products = data.products;
+            var flow = data.flow;
+            products.forEach(function(product){
+                if(!flow)
+                {
+                    flow =  product.flow;
+                }
+                ga('ec:addProduct', {
+                'id': product.productId,
+                'name': product.productName,
+                'category': flow,
+                'price': product.price,
+                'quantity': 1
+                });
+            });
+            ga('ec:setAction', 'add');
+
+            pogo.ga.sendEvent(flow,'add product','add to cart');
+        }
+    };
+
+    pogo.ga.ec.payment = function (data) {
+        pogo.ga.ec.send(data);
+    };
+
+    pogo.ga.ec.review = function (data) {
+         pogo.ga.ec.send(data);
+    };
+
+    pogo.ga.ec.confirm = function (data) {
+        if(data.payment && data.products)
+        {
+            var payment = data.payment;
+            var products = data.products;
+            var totalPrice=0;
+            ga('set', '&cu', payment.currency);
+
+            products.forEach(function(product){
+                ga('ec:addProduct', {
+                'id': product.productId,
+                'name': product.productName,
+                'category': data.flow,
+                'price': product.price,
+                'quantity': 1
+                });
+            });
+
+            ga('ec:setAction', 'purchase', {
+                'id': data.transactionId,
+                'revenue': payment.revenue,
+                'tax': payment.tax
+            });
+            pogo.ga.ec.send(data);
+        }
+    };
+
+    pogo.ga.ec.send = function (data) {
+        var pageName;
+        if(data.pageName && data.step){
+            pageName = data.pageName + "/" + data.step;
+        }
+        pogo.ga.sendPageView(pageName);
+    };
+    
+
+    (function() {
+        // create GA tag
+        var fields = { };
+        if ('1050788710' !== '-1') {
+            fields.userId = '1050788710';
+        }
+
+        var clientId = getParameterByName('clientId', location.href);
+
+        if (clientId) {
+            fields.clientId = clientId;
+        }
+
+        pogo.ga.create('UA-37502549-1', fields);
+
+        // advertising features plugin
+        pogo.ga.require('displayfeatures');
+
+        // advanced ecommerce plugin
+        pogo.ga.require('ec');
+
+        // set page url TODO filter all query params except intcmp
+        
+        pogo.ga.setPage('/game_start/squelchies');
+        
+
+        
+        pogo.ga.setCustomDimension('dimension1', 'CLUB');
+        
+        pogo.ga.setCustomDimension('dimension2', '1050788710');
+        
+        pogo.ga.setCustomDimension('dimension3', 'pogop');
+        
+        pogo.ga.setCustomDimension('dimension5', 'pogo');
+        
+        pogo.ga.setCustomDimension('dimension6', '6855704107421846');
+        
+        pogo.ga.setCustomDimension('dimension7', 'squelchies');
+        
+
+        // ecommerce
+        
+
+        // send pageview
+        var intcmp = getParameterByName('intcmp', location.href);
+
+        if (intcmp) {
+            ga('ec:addPromo', {
+                'id': intcmp,
+                'name': intcmp
+            });
+            ga('ec:setAction', 'promo_click');
+        }
+
+        
+            pogo.ga.sendPageView();
+        
+
+        // send events
+        
+
+        // track uncaught JS errors
+        var onError = function(msg, error) {
+            if (error) {
+                pogo.ga.trackError(msg, error.stack);
+            } else {
+                pogo.ga.trackError(msg, '')
+            }
+        };
+
+        window.addEventListener('unhandledrejection', function(e) {
+            if (e.reason) {
+                onError(e.reason.message, e.reason);
+            } else {
+                onError(e.detail.reason.message, e.detail.reason);
+            }
+        });
+
+        window.addEventListener('error', function(e) {
+            if (e.error) {
+                onError(e.error.message, e.error);
+            }
+        });
+
+        
+
+        // call postInit on ready
+        if (document.readyState === 'complete' ||
+            (document.readyState !== 'loading' && !document.documentElement.doScroll)) {
+            postInit();
+        } else {
+            window.addEventListener('DOMContentLoaded', postInit);
+        }
+
+        function postInit() {
+            sendIntcmpImpressions();
+            attachClientIdToExternalLines();
+        }
+
+        function sendIntcmpImpressions() {
+            var forEach = function (array, callback, scope) {
+                for (var i = 0; i < array.length; i++) {
+                    callback.call(scope, array[i], i);
+                }
+            };
+            var intcmps = {};
+            var intcmpLinks = document.querySelectorAll('a[href*=intcmp]');
+            if(intcmpLinks.length) {
+                forEach(intcmpLinks, function (el) {
+                    var intcmp = getParameterByName('intcmp', el.href);
+                    if (!intcmps[intcmp]) {
+                        intcmps[intcmp] = true;
+                        ga('ec:addPromo', {
+                            'id': intcmp,
+                            'name': intcmp
+                        });
+                    }
+                });
+                // pogo.ga.sendEvent('internal promotions', 'impression');
+            }
+        }
+
+        window.addEventListener('message', function(event) {
+            var dataJson;
+            try{
+                dataJson = JSON.parse(event.data);
+            } catch( e ){
+                return;
+            }
+
+            // Ignores null event.data || messages not from pogo_subs
+            if (!dataJson || dataJson.name != 'pogo_subs') return;
+            pogo.ga.create('UA-37502549-1', { clientId: dataJson.clientId});
+        });
+
+        function attachClientIdToExternalLines() {
+            ga(function(tracker) {
+                var clientId = tracker.get('clientId');
+                if(clientId) {
+                    document.querySelectorAll('a[href*="/action/pogop/pogogems/fund.do"], a[href*="/action/pogop/welcome.do"], a[href*="/action/pogop/heavyregview.do"], a[href*="/action/pogop/heavyregview.do"], a[href*="/action/lb5store/offer-list.do"], a[href*="/action/lb5store/coins-offer-list.do"]').forEach(
+                            function (link) {
+                                var  hl = link.href;
+                                if(hl && hl.indexOf('http') == 0)
+                                {
+                                    var clid = getParameterByName('clientId',hl);
+                                    if(!clid) {
+                                        if(link.href.indexOf("?") == -1) {
+                                           link.href += '?clientId=' + clientId;
+                                        } else {
+                                            link.href += '&clientId=' + clientId;
+                                        }
+                                    }
+                                }
+                            }
+                        );
+                    }
+                }
+            );
+        }
+
+        function getParameterByName(name, url) {
+            name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+            var regex = new RegExp('[\\?&]' + name + '=([^&#]*)'),
+                results = regex.exec(url);
+            return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+        }
+    })();
+
+
+    </script>
+    <script async src='http://www.google-analytics.com/analytics.js'></script>
+    <iframe src="http://mindmup.github.io/3rdpartycookiecheck/start.html" style="display:none"></iframe>
+    <script>
+        var receiveMessage = function (evt) {
+            if (evt.data === 'MM:3PCunsupported') {
+                // pogo.ga.sendEvent('third party cookie', 'disabled');
+            }
+        };
+        window.addEventListener("message", receiveMessage, false);
+    </script>
+
+
+	<script src="http://cdn.pogo.com/v/G31y2g/js/errors.js" type="text/javascript" charset="utf-8" ></script>
+	<link rel="StyleSheet" href="http://cdn.pogo.com/v/GS90Jw/include/css/game/embedded/game-iframe.css"/>
+	
+
+
+	<script language="Javascript">
+        function findFrame(current, name, depth){
+            try{
+                if(current.name==name){
+                    return current;
+                }
+            } catch (e){
+                //happens if frame is cross domain
+                return;
+            }
+            if(depth==0){
+                return;
+            }
+            for(var i=0;i<current.frames.length;i++){
+                foundFrame = findFrame(current.frames[i],name,depth-1);
+                if(foundFrame){
+                    return foundFrame;
+                }
+            }
+        }
+
+        // _parentFrames is working a cache, and the frameName look up will always work
+        // after it is initialized even when the name of the frame has been changed.
+        // this is a protection so that the game can continue after the game intermission
+        // when the name "gameShell" has changed by the ad provider.
+        var _parentFrames = {};
+        function findParentFrame(frameName, depth) {
+            if (!_parentFrames[frameName]) {
+                _parentFrames[frameName] = findFrame(parent, frameName, depth);
+            }
+            return _parentFrames[frameName];
+        }
+
+        function redirectReplace(url, frameName){
+            var frame = findParentFrame(frameName, 4);
+            if (frame){
+                frame.location.replace(url);
+            }else{
+                if (window.console) console.log('Unable to find frame:' + frameName);
+            }
+        }
+
+        function onLoad() {
+            
+            
+            if (typeof(PogoXDDestination) != 'undefined') {
+                //prevent users from using backdoors to access a page without egp
+                
+                PogoXDDestination.ensureEgpPage('http://www.pogo.com/games/squelchies');
+                PogoXDDestination.gamePlayOn();
+            }
+            
+        }
+        function onUnload() {
+            
+            
+            
+            
+        }
+
+        
+
+        
+        window.focus();
+	</script>
+	
+	<script language="Javascript">function idleMillis(){var m = document.game.getMillisIdle(); return m; }</script>
+
+	
+	<script src="http://cdn.pogo.com/v/IbfV5g/include/js/libraries/jquery.js" type="text/javascript" charset="utf-8" ></script>
+	<script type = "text/javascript">
+        var $j = jQuery;
+        $(window).on('beforeunload',beforeCloseWindow);
+        if (window.top.opener != undefined){
+            var tableWindow = window.top.opener.parent;
+        }
+
+		/*
+		 Show popup in IE will trigger function "beforeunload". In that case, we shouldn't do anything
+		 in beforeunload because player doesn't mean to close game window.
+		 */
+        var isShowPopupInGame = false;
+
+        function showPopupInGame() {
+            isShowPopupInGame = true;
+        }
+
+        function beforeCloseWindow() {
+            if(isShowPopupInGame) {
+                isShowPopupInGame = false;
+                return;
+            }
+            if(window.document.fgf && window.document.fgf.onCloseGameWindow) {
+				window.document.fgf.onCloseGameWindow();
+            }else {
+                if(tableWindow && tableWindow.frames["table"] && tableWindow.frames["table"].document.fgf.onCloseGameWindow){
+                    tableWindow.frames["table"].document.fgf.onCloseGameWindow();
+                }
+            }
+        }
+	</script>
+
+
+
+<!-- Facebook Pixel Code -->
+<script>
+    function pageInIframe() {
+        try {
+            return window.self !== window.top;
+        } catch (e) {
+            return true;
+        }
+    }
+
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+        document,'script','//connect.facebook.net/en_US/fbevents.js');
+        if (!pageInIframe()) {
+            fbq('init', '1747262132237554'); // Insert your pixel ID here.
+            fbq('track', 'PageView');
+        }
+</script>
+<noscript><img height="1" width="1" style="display:none"
+               src="http://www.facebook.com/tr?id=1747262132237554&ev=PageView&noscript=1"
+/></noscript>
+<!-- DO NOT MODIFY -->
+<!-- End Facebook Pixel Code --></head>
+
+<body style="overflow:hidden;margin:0;position:relative" bgcolor="ffffff" leftmargin="0" rightmargin="0" topmargin="0" bottommargin="0" marginwidth="0" marginheight="0" onLoad="onLoad()" onUnload="onUnload()"  >
+
+
+
+<!-- Begin comScore Tag -->
+<script>
+	var _comscore = _comscore || [];
+	_comscore.push({ c1: "2", c2: "6035165" });
+	(function() {
+		var s = document.createElement("script"), el = document.getElementsByTagName("script")[0]; s.async = true; s.src = (document.location.protocol == "http:" ? "http://sb" : "http://b") + ".scorecardresearch.com/beacon.js"; el.parentNode.insertBefore(s, el); 
+	})();
+</script>
+<noscript>
+	<img src="http://sb.scorecardresearch.com/p?c1=2&c2=6035165&cv=2.0&cj=1" />
+</noscript>
+<!-- End comScore Tag -->
+
+<script src="http://cdn.pogo.com/v/ItUZYw/room/pagenavigator.js" type="text/javascript" charset="utf-8" ></script>
+<script type="text/javascript">
+    var pagenavigatorObj;
+    if (window.postMessage) {
+        // if cross site messaging is supported by browser
+        var homepageUrlPrefix='http://www.pogo.com/';
+        var idx = homepageUrlPrefix.indexOf('?');
+        if (idx > 0) {
+            homepageUrlPrefix = homepageUrlPrefix.substring(0, idx);
+        }
+        pagenavigatorObj = new PageNavigator("squelchies",homepageUrlPrefix);
+        pagenavigatorObj.intermissionUrl = '/exhibit/intermission.jsp?game=squelchies&vers=20.0.4.38&site=pogop&background=-13408564&vmtype=other&foreground=-1&install=true';
+        if (window.addEventListener) {
+            window.parent.addEventListener("message", receiveMessage, false);
+        } else if (window.attachEvent) {
+            window.parent.attachEvent('onmessage', receiveMessage);
+        }
+    } else {
+        pagenavigatorObj = new PageNavigator("squelchies");
+        pagenavigatorObj.intermissionUrl = '/exhibit/intermission.jsp?game=squelchies&vers=20.0.4.38&site=pogop&background=-13408564&vmtype=other&foreground=-1&install=true';
+    }
+
+    function receiveMessage(e) {
+        // even though this function is triggered by parent iframe it is executed in a context of this iframe
+        if (e.data == 'closeStore') {
+            var gameShellFrame = window.parent.frames['gameShell'];
+            if(!gameShellFrame)
+            {
+                gameShellFrame = window.parent.frames['game'];
+            }
+            if (gameShellFrame) {
+                var gamediv = gameShellFrame.document.getElementById('gamearea');
+                if ( gamediv ) gamediv.style.visibility = 'visible';
+                var storediv = gameShellFrame.document.getElementById('storearea');
+                if (storediv) { storediv.style.visibility = 'hidden';}
+                var storeiFrame = gameShellFrame.document.getElementById('storeareaiframe');
+                if (storeiFrame) {storeiFrame.src = "/store/portable/loading.do";}
+                IGPdiv=window.parent.parent.document.getElementById('igp');
+                if(IGPdiv){
+                    IGPdiv.style.display='';
+                }
+            }
+        }
+    }
+
+    function showUrlOpen(url) {
+        parent.document.getElementById("Launch").src=url;
+    }
+</script>
+
+
+
+<script type="text/javascript">
+
+    
+
+    function gaTracking(eventCategory, eventAction, eventLabel) {
+        pogo.ga.sendEvent(eventCategory, eventAction, eventLabel);
+    }
+
+    function showPortableStoreBadge( cmd, gameCode, siteCode, category ) {
+        return pagenavigatorObj.showPortableStoreBadge( cmd, gameCode, siteCode, category );
+    }
+
+    function showGiftPurchase( recipient, occasion, siteCode, pageSection ) {
+        return pagenavigatorObj.showGiftPurchase( recipient, occasion, siteCode, pageSection );
+    }
+
+    function showGiftOpen( entitlementId, siteCode ) {
+        return pagenavigatorObj.showGiftOpen( entitlementId, siteCode );
+    }
+
+    function showGiftView( entitlementId, recipientId, siteCode ) {
+        return pagenavigatorObj.showGiftView( entitlementId, recipientId, siteCode );
+    }
+
+    function showChatPrivacySettings( siteCode ) {
+        return pagenavigatorObj.showChatPrivacySettings( siteCode );
+    }
+
+    // Not sure if this function is needed -glima
+    function showPageBannerPause() {
+        return pagenavigatorObj.showPageBannerPause();
+    }
+
+    // Not sure if this function is needed -glima
+    function showPageBannerAd() {
+        return pagenavigatorObj.showPageBannerAd();
+    }
+
+    function hidePortableStore() {
+        var storediv = document.getElementById('storearea');
+        var returnValue = false;
+
+        if ( storediv && storediv.style.visibility == 'visible' ) {
+            returnValue = true;
+            storediv.style.visibility = 'hidden';
+        }
+        return returnValue;
+    }
+
+    function showPortableStore() {
+        var storediv = document.getElementById('storearea');
+        var returnValue = false;
+
+        if ( storediv && storediv.style.visibility != 'visible' ) {
+            returnValue = true;
+            storediv.style.visibility = 'visible';
+        }
+        return returnValue;
+    }
+</script>
+<center>
+<applet id="gameapplet" name="game" mayscript="true" code="com.pogo.game.client2.squelchies.SquelchiesApplet" height="506" width="776"><param name="browserVersion" value="5 0 0 Netscape"><param name="browserInfo" value="Mozilla/5.0 (Windows NT 10.0; WOW64; Trident/7.0; rv:11.0) like Gecko"><param name="tokenParams" value="standalone '1' debug '1'"><param name="locale" value="en_US_pogop"><param name="gametitlename" value="Squelchies"><param name="scrn" value="Steviewonder322"><param name="rhst" value="www.pogo.com"><param name="ahst" value="game3.pogo.com"><param name="site" value="pogop"><param name="game" value="squelchies"><param name="lkey" value="s.NzgyZjZmNjctZDc4Zi00NzQ3LWE5NDItMGE4MjdkZjI5YjY4.190604011803"><param name="unid" value="6855704107421846"><param name="kw" value="az22"><param name="auto" value="PlayNow"><param name="apid" value=""><param name="rkey" value="squelchies-plsquelchiessf007"><param name="anam" value="Fish and Chips (UK)"><param name="cnid" value="136825"><param name="rspt" value="12311"><param name="hasRatings" value="false"><param name="maxTables" value="70"><param name="maxSeats" value="4"><param name="errorClosePage" value="http://game3.pogo.com/room/util/egpOpenPregame.jsp?game=squelchies&rhst=www.pogo.com"><param name="errorFrame" value="Main"><param name="errorPrefix" value="http://www.pogo.com/error/"><param name="errorSuffix" value=".jsp?site=pogop&game=squelchies&lkey=s.NzgyZjZmNjctZDc4Zi00NzQ3LWE5NDItMGE4MjdkZjI5YjY4.190604011803&rkey=squelchies-plsquelchiessf007&install=true&vmtype=other&vmver=1.8.0_211&autoapid=PlayNow"><param name="intermissionGameFrame" value="gameShell"><param name="useLiveConnect" value="true"><param name="launchPage" value="/room/util/urlopen.jsp"><param name="launchParams" value="&site=pogop&game=squelchies&lkey=s.NzgyZjZmNjctZDc4Zi00NzQ3LWE5NDItMGE4MjdkZjI5YjY4.190604011803"><param name="launchFrame" value="Launch"><param name="intermissionGameBannerUrl" value="/exhibit/game/liveness.jsp?site=pogop&game=squelchies&lkey=s.NzgyZjZmNjctZDc4Zi00NzQ3LWE5NDItMGE4MjdkZjI5YjY4.190604011803&rhst=www.pogo.com&hasNewDesign=false&useNewDesignForAuth=false"><param name="intermissionIntermissionBannerUrl" value="/exhibit/game/liveness.jsp?site=pogop&game=squelchies&lkey=s.NzgyZjZmNjctZDc4Zi00NzQ3LWE5NDItMGE4MjdkZjI5YjY4.190604011803&rhst=www.pogo.com&hasNewDesign=false&useNewDesignForAuth=false&pause=1"><param name="intermissionBannerFrame" value="aad"><param name="intermissionGameUrl" value="/room/game/gameshell.jsp?apid&ugifts=0&rhst=www.pogo.com&rspt=12311&vmver=1.8.0_211&auto=PlayNow&scrn=Steviewonder322&fscreen&seat&site=pogop&ri=true&install=true&ahst=game3.pogo.com&tframe=pogo_IFrameShell&table&game=squelchies&vmtype=other&rkey=squelchies-plsquelchiessf007&anam=Fish+and+Chips+%28UK%29"><param name="intermissionIntermissionUrl" value="/exhibit/intermission.jsp?game=squelchies&vers=20.0.4.38&site=pogop&background=-13408564&vmtype=other&foreground=-1&install=true"><param name="config" value="/util/client-props-squelchies.jsp?file=gf2%2Fexternal%2Fsquelchies%2Fdef.properties"><param name="isSingleApplet" value="true"><param name="loadingMsg" value="Please wait, loading..."><param name="clientABTestGroup" value="TestGroup"><param name="clientFullScreenGroup" value="ControlGroup"><param name="flashIgpEnabled" value="false"><param name="igpChallenges" value="true"><param name="igpSponsorship" value="false"><param name="badgeExtensionTime" value="true"><param name="applet-version" value="20.0.5.37"></applet>
+</div>
+</center>
+
+
+
+
+
+
+
+
+
+
+<script src="http://www.pogo.com/include/js/pogodestxdreceiver-v14.js" type="text/javascript" charset="utf-8"></script>
+
+
+
+
+
+
+<iframe src="about:blank" id="inGameEventGATrackingFrame" class="hidden-iframe" frameborder="0"></iframe>
+
+
+<div id="popupDiv"></div>
+
+<style>
+	#igpSignUp { position: absolute; left: 275px; top: 210px }
+	#igpSignIn { position: absolute; left: 275px; top: 210px }
+</style>
+<script src="http://cdn.pogo.com/v/Ibvguw/include/js/tool/ajaxPopup.js" type="text/javascript" charset="utf-8" ></script>
+<script src="http://cdn.pogo.com/v/HbM2ZQ/include/js/plugins/igp-helper.js" type="text/javascript" charset="utf-8" ></script>
+<div id="igpAnchor"></div>
+
+<script type="text/javascript">
+    if("false"=='true' && "Opaque"!='direct')
+    {
+        var cachedIGPTemplate = cachedIGPTemplate || "";
+        var igpGlobalOptions = igpGlobalOptions || {
+                igpEnabled : "true",
+                site : "pogop",
+                authenticationLevel: 'club',
+                gameCode: "squelchies"
+            };
+    }
+
+    function showGuestActionModal(params) {
+        
+        var proxyUrl = "http://www.pogo.com/include/js/newregpopupproxy.html?site=pogop";
+        proxyUrl = proxyUrl.replace("www.","");
+        var parts = proxyUrl.replace('//', '/').split('/');
+        proxyUrl = parts[1];
+        document.domain = proxyUrl.toLowerCase();
+        document.getElementById('popupDiv').style.display = 'block';
+        document.getElementById('popupDiv').innerHTML = "<iframe src=\"/action/pogo/createAccountpopup.do?" + params + "\" id=\"newRegFlowOverlay\" scrolling=\"no\" style=\"position:absolute; left:0; top:0; width:100%; height:100%; overflow:hidden; border:none; background:transparent;\" allowTransparency=\"true\"></iframe>";
+        
+    }
+
+    // Calls Google Analytics tag.
+    function emitInGameGAEvent(params) {
+        
+        var iFrame = document.getElementById('inGameEventGATrackingFrame');
+        iFrame.src = '/game/gameeventpagegoogleanalytics.do?game=squelchies&' + params + '&random=' + (new Date()).getTime();
+        
+    }
+
+    // Omniture is deprecated, please use emitInGameGAEvent.
+    function emitInGameOmnitureEvent(params) {
+        emitInGameGAEvent(params);
+    }
+
+    function popUpRollupPage(gameParams) {
+        var authenticationLevel = 'guest';
+        
+        
+        
+        authenticationLevel = 'club';
+        
+        
+        
+        
+
+        var wModeValue = "";
+        
+        wModeValue = jQuery('#fgf > embed[name|="fgf"]').attr("wmode");
+        
+
+        var options = {
+            wMode : wModeValue,
+            closeCallback : function() {
+                document.fgf.focus();
+                document.fgf.restart();
+            },
+            backToMenuCallback : function() {
+                document.fgf.focus();
+                document.fgf.backToMenu();
+            },
+            showHighScoresCallback: function() {
+                document.fgf.requestHighScores();
+            },
+            showEGPTabCallback: function( tabId ) {
+                if(typeof(PogoXDDestination) != 'undefined' && typeof PogoXDDestination.triggerTab == 'function')
+                    PogoXDDestination.triggerTab( tabId );
+            },
+            site: "pogop",
+            authenticationLevel: authenticationLevel,
+            gameCode: "squelchies",
+            posStyle: "position: absolute; left: 5px; top: 27px;"
+        };
+        if (options.wMode == "direct" || options.wMode == "Direct") {
+            findIgpHost().showIgp('fgf-direct', gameParams, doReturnToGameFGF, doShowHighScoresFGF, backToMenuFGF, doReg);
+        }else{
+            jQuery('#igpAnchor').pogoIGPHelper(gameParams,options);
+        }
+    }
+    // FGF callback functions
+    function doReturnToGameFGF() {
+        document.fgf.focus();
+        document.fgf.restart();
+    }
+
+    function doShowHighScoresFGF(){
+        document.fgf.requestHighScores();
+    }
+
+    function backToMenuFGF(){
+        document.fgf.focus();
+        document.fgf.backToMenu();
+    }
+
+    function doReturnToGame() {
+        var gameapplet = document.getElementById("gameapplet");
+        if(gameapplet != null)
+        {
+            gameapplet.restart();
+        }
+    }
+
+    function setIntermissionTimerToZero() {
+        var gameapplet = document.getElementById("gameapplet");
+        if(gameapplet != null) {
+            gameapplet.setIntermissionTimerToZero();
+        }
+    }
+
+    function doShowHighScores(){
+        var gameapplet = document.getElementById("gameapplet");
+        if(gameapplet != null)
+        {
+            gameapplet.showHighScores();
+        }
+    }
+
+    function findIgpHost() {
+        var p = parent;
+        for (var i = 0; i < 5; ++i) {
+            try {
+                if (typeof p.showIgp == 'function') return p;
+            }
+            catch (e) { }
+            p = p.parent;
+        }
+        return null;
+    }
+
+    function doReg(){
+        window.top.location.href = "/action/pogo/lightregview.do";
+    }
+
+    function doCustomizeAction(){
+        var gameapplet = document.getElementById("gameapplet");
+        if(gameapplet != null)
+        {
+            gameapplet.customizeAction();
+        }
+    }
+
+    function closeRollupAppletPage(gameParams) {
+        findIgpHost().closeIgp();
+    }
+
+    function hideIGPRollup(gameParams){
+        findIgpHost().hideIgp();
+
+    }
+    function resumeIGPRollup(gameParams){
+        findIgpHost().resumeIgp();
+    }
+
+    function popUpRollupAppletPage(gameParams) {
+        findIgpHost().showIgp('java', gameParams, doReturnToGame, doShowHighScores,doCustomizeAction, doReg);
+    }
+
+    function disableAdAutoRefresh() {
+        if (window.postMessage) {
+            top.window.postMessage('disableAdAutoRefresh', '*');
+        }
+    }
+
+    function enableAdAutoRefresh() {
+        if (window.postMessage) {
+            top.window.postMessage('enableAdAutoRefresh', '*');
+        }
+    }
+
+    function triggerChallengeTab(){
+        if(typeof(PogoXDDestination) != 'undefined' && typeof PogoXDDestination.triggerTab == 'function')
+        {
+            PogoXDDestination.triggerTab( 'challenge' );
+        }
+    }
+
+    function findRegisterChallengeCallBackHost(){
+        var p = parent;
+        for (var i = 0; i < 5; ++i) {
+            try {
+                if (typeof p.registerFlashIGPCallBack == 'function') return p;
+            }
+            catch (e) { }
+            p = p.parent;
+        }
+        return null;
+    }
+
+    function registerFlashIGPCallBack(){
+        var regchallengeCallBack = findRegisterChallengeCallBackHost();
+        if(regchallengeCallBack){
+            regchallengeCallBack.registerFlashIGPCallBack( flashIGPChallengeInfoCallback );
+            regchallengeCallBack.registerUpdateFlashIGPCallBack( flashIGPUpdateChallengeInfoCallback );
+        }
+    }
+
+    function flashIGPChallengeInfoCallback(igpChallengeInfo){
+        document.fgf.challengeInfoCallback(JSON.stringify(igpChallengeInfo));
+    }
+
+    function flashIGPUpdateChallengeInfoCallback(igpChallengeInfo){
+        document.fgf.updateChallengeInfoCallback(JSON.stringify(igpChallengeInfo));
+    }
+
+    function postNavigateToMixAndMagicPage(){
+        top.window.postMessage('navigateToMixAndMagicPage', '*')
+    }
+
+    function showAddTimePopup(challengeId, type){
+        PogoXDDestination.showAddTimePopup(challengeId, type);
+    }
+
+</script>
+
+<script type="text/javascript">
+    var fgf_obj = document.getElementById("fgf");
+    var addEvent = (function(){
+        if (window.addEventListener) {
+            return function(el, sType, fn, capture) {
+                if(el!=null){
+                    el.addEventListener(sType, fn, (capture));
+                }
+            };
+        } else if (window.attachEvent) {
+            return function(el, sType, fn, capture) {
+                if(el!=null){
+                    el.attachEvent("on" + sType, fn);
+                }
+            };
+        } else {
+            return function(){};
+        }
+    })();
+
+    var stopEvent = function(event) {
+        if (event.stopPropagation) {
+            event.stopPropagation();
+        } else {
+            event.cancelBubble = true;
+        }
+
+        if (event.preventDefault) {
+            event.preventDefault();
+        } else {
+            event.returnValue = false;
+        }
+    };
+
+    function thisMovie(movieName) {
+        if (navigator.appName.indexOf("Microsoft") != -1) {
+            return window[movieName];
+        } else {
+            return document[movieName];
+        }
+    }
+
+    function sendToActionScript(value) {
+        thisMovie("fgf").sendMsgToAS("mouseWheel", value);
+    }
+
+    var mousewheel = navigator.userAgent.indexOf('Firefox') >= 0 ? "DOMMouseScroll" : "mousewheel";
+    addEvent(fgf_obj, mousewheel, handleWheel, false);
+    function handleWheel(event) {
+        event = window.event || event;
+        stopEvent(event);
+        if (fgf_obj) {
+            var delta = 0;
+            var s = "";
+            for (var key in event)
+            {
+                s += key + "," + event[key] + "\n<br />"
+            }
+            if (event.wheelDeltaY != null)
+                delta = event.wheelDeltaY;
+            else if (event.wheelDelta != null)
+                delta = event.wheelDelta;
+            else if (event.detail != null)//For firefox, up is < 0, down > 0, IE and chrome opposite
+                delta = -event.detail;
+            sendToActionScript({delta:delta});
+        }
+    }
+</script>
+
+
+<script src="http://cdn.pogo.com/v/Ibvg_A/include/js/tool/flashIGPPopup.js" type="text/javascript" charset="utf-8" ></script>
+<script type="text/javascript">
+
+    var isFlashIgp = "false";
+
+    if(isFlashIgp == "true"){
+        var mMode = "Opaque";
+        var gameCode = "squelchies";
+        initIgpSignUp(mMode,gameCode);
+    }
+</script>
+
+
+
+<script>
+    jQuery(document).ready(function(){
+        window.showIgpSignUp = function(){ window.top.location.assign("http://www.pogo.com/action/pogo/createAccount.do?intcmp=u_reg_igp_challenge_squelchies"); }
+    });
+</script>
+<iframe class="hidden-iframe" name="StartGameTaggingFrame" src="/game/startgametagging.do?game=squelchies"/>
+
+
+
+
+
+
+</body>
+</html>

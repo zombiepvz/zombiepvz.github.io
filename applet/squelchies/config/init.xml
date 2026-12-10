@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<script view='584,506' debug='false'>
+
+  <sprite image='background.jpg' x='292' y='CTR'/>
+
+ <!-- image processing -->
+
+  <sprite>
+   <anim.Preload sounds='sounds/addown,sounds/bonus,sounds/catch,sounds/charge1,sounds/charge2,sounds/charge3,sounds/getem1,sounds/getem2,sounds/getem3,sounds/getem4,sounds/getem5,sounds/getem6'/>
+   <anim.Preload sounds='sounds/holycow1,sounds/holycow2,sounds/holycow3,sounds/lev1,sounds/lev2,sounds/match,sounds/match1,sounds/nope,sounds/ohno1,sounds/ohno2,sounds/ohno3,sounds/ohno4'/>
+   <anim.Preload sounds='sounds/poof,sounds/runaway1,sounds/runaway2,sounds/runaway3,sounds/runaway4,sounds/screenin,sounds/screenout'/>
+   <anim.Cutter image='bonus_1x7.jpg' min='0' zeros='4' flush='true'/>
+   <anim.Cutter image='bucketnumbers_1x10' zeros='1' alpha='true' flush='true'/>
+   <anim.Cutter image='chestgems_1x6.jpg' zeros='1' flush='true'/>
+   <anim.Cutter image='chestnumbers_1x10' zeros='1' alpha='true' flush='true'/>
+   <anim.Cutter image='coin_1x16' zeros='4' alpha='true' flush='true'/>
+   <anim.Cutter image='combo_1x5.jpg' zeros='1' flush='true'/>
+   <anim.Cutter image='crab_1x18' zeros='4' alpha='true' flush='true'/>
+   <anim.Cutter image='Eggblow_1x5' zeros='4' alpha='true' flush='true'/>
+   <anim.Cutter image='fish_1x11' zeros='4' alpha='true' flush='true' flush='true'/>
+   <anim.Cutter image='jellyfish_1x7' zeros='4' alpha='true' flush='true'/>
+   <anim.Cutter image='menupieces_1x9' alpha='true' flush='true'/>
+   <anim.Cutter image='round-numbers_1x10' zeros='1' alpha='true' flush='true'/>
+   <anim.Cutter image='squenumbers_1x10' zeros='1' alpha='true' flush='true'/>
+   <anim.Cutter image='squestrip0_1x28' base='sque' alpha='true' zeros='4' min='0' flush='true'/>
+   <anim.Cutter image='squestrip1_1x28' base='sque' alpha='true' zeros='4' min='28' flush='true'/>
+   <anim.Cutter image='squestrip2_1x28' base='sque' alpha='true' zeros='4' min='56' flush='true'/>
+   <anim.Cutter image='squestrip3_1x28' base='sque' alpha='true' zeros='4' min='84' flush='true'/>
+   <anim.Cutter image='squestrip4_1x28' base='sque' alpha='true' zeros='4' min='112' flush='true'/>
+   <anim.Cutter image='squestrip5_1x28' base='sque' alpha='true' zeros='4' min='140' flush='true'/>
+   <anim.Image source='fish0000' filter='hflip' store='fishH0000'/>
+   <anim.Image source='fish0001' filter='hflip' store='fishH0001'/>
+   <anim.Image source='fish0002' filter='hflip' store='fishH0002'/>
+   <anim.Image source='fish0003' filter='hflip' store='fishH0003'/>
+   <anim.Image source='fish0004' filter='hflip' store='fishH0004'/>
+   <anim.Image source='fish0005' filter='hflip' store='fishH0005'/>
+   <anim.Image source='fish0006' filter='hflip' store='fishH0006'/>
+   <anim.Image source='fish0007' filter='hflip' store='fishH0007'/>
+   <anim.Image source='fish0008' filter='hflip' store='fishH0008'/>
+   <anim.Image source='fish0009' filter='hflip' store='fishH0009'/>
+   <anim.Image source='fish0010' filter='hflip' store='fishH0010'/>
+<!--
+   <anim.Image source='fish0012' filter='hflip' store='fishH0012'/>
+   <anim.Image source='fish0013' filter='hflip' store='fishH0013'/>
+   <anim.Image source='fish0014' filter='hflip' store='fishH0014'/>
+   <anim.Image source='fish0015' filter='hflip' store='fishH0015'/>
+   <anim.Image source='fish0016' filter='hflip' store='fishH0016'/>
+-->
+   <anim.Destroy/>
+  </sprite>
+
+ <!-- prototypes -->
+
+<!--
+  <sprite proto='rankstat' name='rankstat' image='menupieces000' x='58' y='163'>
+   <anim.slev.Popup w='110' h='132'>
+-->
+  <sprite proto='rankstat' name='rankstat' image='menupieces000' x='69' y='163'>
+   <anim.slev.Popup w='132' h='132'>
+   <anim.Clone proto='rankstatTxt1' insert='TOP'/>
+   <anim.Clone proto='rankstatTxt2' insert='TOP'/>
+   <anim.Clone proto='rankstatTxt3' insert='TOP'/>
+   <anim.Block name='block' wait='40'/>
+   <anim.Sound play='sounds/screenout'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='rankstatTxt1' text='---' style='b' face='arial' size='11' color='FFCC66'>
+<!--
+   <anim.Slave target='rankstat' dx='44' dy='20'/>
+-->
+   <anim.Slave target='rankstat' dx='55' dy='20'/>
+   <anim.slev.TextKey target='.wrap' key='popup.rankstat.title'/>
+   <anim.WordWrap name='wrap' max='28' leading='12'/>
+  </sprite>
+
+  <sprite proto='rankstatTxt2' text='---' style='b' face='arial' size='11' color='FFCC66'>
+<!--
+   <anim.Slave target='rankstat' dx='44' dy='40'/>
+-->
+   <anim.Slave target='rankstat' dx='55' dy='40'/>
+<!--
+   <anim.slev.TextKey target='.wrap' key='popup.rankstat.text.1' strvar='rank_name'/>
+-->
+   <anim.slev.TextKey target='.wrap' key='global:rank_nm_prop' strvar='rank_name'/>
+   <anim.WordWrap name='wrap' max='28' leading='12'/>
+  </sprite>
+
+  <sprite proto='rankstatTxt3' text='---' style='b' face='arial' size='11' color='FFCC66'>
+<!--
+   <anim.Slave target='rankstat' dx='44' dy='80'/>
+-->
+   <anim.Slave target='rankstat' dx='55' dy='80'/>
+<!--
+   <anim.slev.TextKey target='.wrap' key='popup.rankstat.text.2' intvar='rank_next'/>
+-->
+   <anim.slev.TextKey target='.wrap' key='global:rank_msg' intvar='rank_next'/>
+   <anim.WordWrap name='wrap' max='28' leading='12'/>
+  </sprite>
+
+  <sprite proto='bubbles'>
+   <anim.Clone proto='bubble' copies='10'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='bubble' image='bubble'>
+   <anim.Motion dir='random360' spd='random200_500' acc='-10'>
+   <anim.Motion name='boyancy' dir='0' spd='0' acc='50' max='500'>
+   <anim.Block name='block' wait='random10_20'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='logoSkip' name='logoSkip' hidden='false' w='90' h='50' hidden='true'>
+   <anim.Slave target='logo' dx='5' dy='110' hidden='notrack'/>
+   <anim.Clicker name='button' target='logo.block' sound='sounds/button' msg='ACTIVATE' hidden='ignore' keycode='32' trigger='press'/>
+  </sprite>
+
+  <sprite proto='logo' name='logo' image='title.jpg' x='292' y='250' hidden='true'>
+   <anim.Block wait='40'/>
+   <anim.Message msg='hidden=false'/>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Clone proto='bubbles' insert='TOP' props="x='100' y='125'"/>
+   <anim.Clone proto='bubbles' insert='TOP' props="x='485' y='125'"/>
+   <anim.Clone proto='bubbles' insert='TOP' props="x='100' y='380'"/>
+   <anim.Clone proto='bubbles' insert='TOP' props="x='485' y='380'"/>
+   <anim.Clone proto='logoSkip' insert='TOP'/>
+   <anim.Block name='block'/>
+   <anim.Sound play='sounds/screenout'/>
+   <anim.Clone proto='bubbles' insert='TOP' copies='10' props="x='random100_485' y='random125_380'"/>
+   <anim.Message target='logoSkip.button' msg='DISABLE'/>
+   <anim.Motion spd='2000' dir='0'/>
+   <anim.Clone proto='gameStart'/>
+  </sprite>
+
+ <sprite proto='gameStart'>
+   <anim.Message wait='10' target='game.rules' msg='cmd=restart' block='true'/>
+   <anim.Destroy/>
+ </sprite>
+
+  <sprite proto='fps' color='FFFF00' face='Courier' size='12' text='FPS' x='530' y='495' hidden='true'>
+   <anim.Block name='block' wait='20'/>
+   <anim.FrameRateMonitor name='monitor' display='true' delay='100' min='20'/>
+  </sprite>
+
+  <sprite proto='mem' color='FFFF00' face='Courier' size='12' text='mem' x='70' y='495'>
+   <anim.MemoryMonitor/>
+  </sprite>
+
+  <sprite proto='bucket' name='bucket' image='bucket-back'>
+    <anim.slev.Bucket target='cursor' y='450' xmin='100' xmax='500' edge='nohide'>
+<!--
+    <anim.Clone proto='bucketTxt' insert='ABOVE'/>
+    <anim.Clone proto='bucketFront' insert='ABOVE'/>
+-->
+  </sprite>
+
+  <sprite proto='bucketFront' name='bucketFront' image='bucket-front'>
+   <anim.Slave target='bucket' dx='0' dy='0' edge='nohide'/>
+  </sprite>
+
+  <sprite proto='bucketTxt' name='bucketTxt' x='100' y='100'>
+   <anim.Slave target='bucket' dx='-15' dy='30'/>
+   <anim.Digits name='digits' dx0='15' dy0='6' dx1='15' dy1='-6' base='bucketnumbers' zeros='3' suppress='false'/>
+  </sprite>
+
+  <sprite proto='bucketZone' name='bucketZone' w='46' h='20' color='99ff00' hidden='true'>
+   <anim.Slave target='bucket' dy='-1' hidden='notrack'/>
+  </sprite>
+
+  <sprite proto='popup' name='popup' image='menupieces000' x='CTR' y='CTR' hidden='true'>
+<!--
+   <anim.slev.Popup w='264' h='220'>
+-->
+   <anim.slev.Popup w='286' h='220'>
+   <anim.Clone proto='popupOK' insert='TOP'/>
+   <anim.Clone proto='popupCheckbox' insert='TOP'/>
+   <anim.Message target='popup' msg='hidden=false' wait='1'/>
+   <anim.Block name='block'/>
+   <anim.Message target='game.rules' msg='helpdone=true'/>
+   <anim.Destroy target='popupPointer'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='popupTitle' name='popupTitle' text='---' color='FFCC66' size='14' style='b' face='arial'>
+   <anim.Slave target='popup' dy='10' dx='130'/>
+   <anim.WordWrap name='wrap' max='31' leading='16'/>
+  </sprite>
+
+  <sprite proto='popupTxt' name='popupTxt' text='---' color='FFCC66' align='center' size='14' style='b' face='arial'>
+   <anim.Slave target='popup' dy='40' dx='130'/>
+   <anim.WordWrap name='wrap' max='31' leading='16'/>
+  </sprite>
+
+  <sprite proto='popupOK' name='popupOK'>
+   <anim.Slave target='popup' dx='30' dy='180'/>
+   <anim.Button name='button' sound='sounds/button' target='popup.block' msg='ACTIVATE' all='button-ok' trigger='press' keycode='32'/>
+  </sprite>
+
+  <sprite proto='popupCheckbox' name='popupCheckbox'>
+   <anim.Slave target='popup' dx='90' dy='172'/>
+   <anim.Clone proto='popupCBTxt' insert='TOP'/>
+   <anim.Button name='button' sound='sounds/checkbox' target='game.rules' msg='cmd=togglePopup' up='checkbox-disabled' down='checkbox-enabled' roll='checkbox-disabled' off='checkbox-enabled' trigger='press'/>
+  </sprite>
+
+  <sprite proto='popupCBTxt' name='popupCBTxt' text=" " color='FFCC66' align='left' size='14' style='b' face='arial'>
+   <anim.slev.TextKey target='popupCBTxt' key='popup.checkbox'/>
+   <anim.Slave target='popupCheckbox' dy='8' dx='15'/>
+  </sprite>
+
+  <sprite proto='popupPointer' name='popupPointer'>
+<!--
+   <anim.Flipbook name='flipper' base='helpind' zeros='4'/>
+   <anim.Signal name='signal' target='.flipper' delay='1' min='0' max='10' loop='true'/>
+-->
+  </sprite>
+
+<!--
+  <sprite proto='gems' name='gems' image='groundgems0006.jpg' x='321' y='486'/>
+-->
+
+  <sprite proto='lrgamt'>
+<!--
+  <sprite proto='lrgamt' name='lrgamt'>
+   <anim.Clone proto='lrgamtSlave'/>
+-->
+   <anim.Digits name='digits' base='squenumbers' zeros='4' suppress='true'/>
+   <anim.Motion name='motion' spd='100' dir='0'/>
+   <anim.Block wait='20'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='lrgamtSlave' image='squelchies'>
+   <anim.Slave name='slave' target='lrgamt' dx='66' dy='12' hidden='notrack'/>
+   <anim.Block wait='20'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='combo' image='combo-blank-bonus'>
+   <anim.Seeker name='seeker' x='70' y='170' max='50' arrive='nodie' dur='5'/>
+   <anim.Block wait='20'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='comboSlave'>
+   <anim.Slave name='slave' dx='-32' dy='14'/>
+   <anim.Block wait='20'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='levcng'>
+   <anim.Clone proto='dialog' insert='TOP'/>
+   <anim.Clone proto='prompt' insert='TOP'/>
+   <anim.slev.TextKey target='prompt.wrap' key='diff.lev.confirm'/>
+  </sprite>
+
+  <sprite proto='again'>
+   <anim.Clone proto='dialog' insert='TOP'/>
+   <anim.Clone proto='prompt' insert='TOP'/>
+   <anim.slev.TextKey target='prompt.wrap' key='new.game.confirm'/>
+  </sprite>
+
+  <sprite proto='prompt' name='prompt' style='b' face='arial' size='15' color='FFCC66'>
+   <anim.Slave target='popup' dx='120' dy='20'/>
+   <anim.WordWrap name='wrap' max='31' leading='17'/>
+  </sprite>
+
+  <sprite proto='dialog' name='popup' image='menupieces000' x='292' y='250' hidden='true'>
+<!--
+   <anim.slev.Popup w='286' h='220'>
+-->
+   <anim.slev.Popup w='264' h='132'>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Clone proto='popupYes' insert='TOP'/>
+   <anim.Clone proto='popupNo' insert='TOP'/>
+   <anim.Message target='popup' msg='hidden=false' wait='1'/>
+  </sprite>
+
+  <sprite proto='popupYes' name='popupYes' hidden='true'>
+   <anim.Slave target='popup' dx='82' dy='90'/>
+   <anim.Button name='button' sound='sounds/button' target='game.rules' msg='cmd=yes' all='button-yes' trigger='press' key='y'/>
+  </sprite>
+
+  <sprite proto='popupNo' name='popupNo' hidden='true'>
+   <anim.Slave target='popup' dx='162' dy='90'/>
+   <anim.Button name='button' sound='sounds/button' target='game.rules' msg='cmd=no' all='button-no' trigger='press' key='n'/>
+  </sprite>
+
+  <sprite proto='bonus' name='bonus' image='menupieces000' x='CTR' y='-150'>
+   <anim.slev.Popup w='264' h='142'>
+   <anim.Block wait='60'/>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Clone proto='bonusSkip' insert='TOP'/>
+   <anim.Clone proto='bonusTxt' insert='TOP'/>
+   <anim.Seeker y='140' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Block name='block'/>
+   <anim.Sound play='sounds/screenout'/>
+   <anim.Message target='bonusSkip.button' msg='DISABLE'/>
+   <anim.Seeker y='-200' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Clone name='game' proto='bonusgame'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='bonusTxt' text='---' style='b' face='arial' size='15' color='FFCC66'>
+   <anim.Slave target='bonus' dx='125' dy='20'/>
+   <anim.slev.TextKey target='.wrap' key='bonus.welcome'/>
+   <anim.WordWrap name='wrap' max='28' leading='17'/>
+  </sprite>
+
+  <sprite proto='bonusSkip' name='bonusSkip'>
+<!--
+   <anim.Slave target='bonus' dx='20' dy='70'/>
+ -->
+   <anim.Slave target='bonus' dx='125' dy='90'/>
+   <anim.Button name='button' sound='sounds/button' target='bonus.block' msg='ACTIVATE' all='button-ok' trigger='press' keycode='32'/>
+  </sprite>
+
+  <sprite proto='bonusgame' name='bonusgame'>
+   <anim.slev.BonusGame name='game'/>
+   <anim.Block name='block'/>
+   <anim.Clone name='next' proto='nextround'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='briefingSml' name='briefing' image='menupieces000' x='292' y='-150'>
+   <anim.slev.Popup w='286' h='110'>
+   <anim.Block wait='5'/>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Clone proto='briefingOKSml' insert='TOP'/>
+   <anim.Seeker y='140' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Block name='block'/>
+   <anim.Sound play='sounds/screenout'/>
+   <anim.Seeker y='-200' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Message target='game.rules' msg='cmd=start'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='briefingMed' name='briefing' image='menupieces000' x='292' y='-150'>
+   <anim.slev.Popup w='286' h='176'>
+   <anim.Block wait='5'/>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Clone proto='briefingOKMed' insert='TOP'/>
+   <anim.Seeker y='140' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Block name='block'/>
+   <anim.Sound play='sounds/screenout'/>
+   <anim.Seeker y='-200' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Message target='game.rules' msg='cmd=start'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='briefingLrg' name='briefing' image='menupieces000' x='292' y='-150'>
+   <anim.slev.Popup w='286' h='264'>
+   <anim.Block wait='5'/>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Clone proto='briefingOKLrg' insert='TOP'/>
+   <anim.Seeker y='140' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Block name='block'/>
+   <anim.Sound play='sounds/screenout'/>
+   <anim.Seeker y='-200' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Message target='game.rules' msg='cmd=start'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='briefing' name='briefing' image='menupieces000' x='292' y='-150'>
+   <anim.slev.Popup w='286' h='220'>
+   <anim.Block wait='5'/>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Clone proto='briefingOK' insert='TOP'/>
+   <anim.Seeker y='140' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Block name='block'/>
+   <anim.Sound play='sounds/screenout'/>
+   <anim.Seeker y='-200' max='30' block='true' arrive='die' dur='10'/>
+   <anim.Message target='game.rules' msg='cmd=start'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='nobriefing'>
+   <anim.Block wait='5'/>
+   <anim.Message target='game.rules' msg='cmd=start'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='briefingTxt' name='briefingTxt' text='testing' style='b' face='arial' size='14' color='FFCC66'>
+<!--
+   <anim.Slave target='briefing' dx='131' dy='15'/>
+-->
+   <anim.Slave target='briefing' dx='131' dy='45'/>
+   <anim.WordWrap name='wrap' max='33' leading='16'/>
+  </sprite>
+
+  <sprite proto='briefingOKSml' name='briefingOK'>
+   <anim.Slave target='briefing' dx='131' dy='70'/>
+   <anim.Button name='button' sound='sounds/button' target='briefing.block' msg='ACTIVATE' all='button-ok' trigger='press' keycode='32'/>
+  </sprite>
+
+  <sprite proto='briefingOKMed' name='briefingOK'>
+   <anim.Slave target='briefing' dx='131' dy='136'/>
+   <anim.Button name='button' sound='sounds/button' target='briefing.block' msg='ACTIVATE' all='button-ok' trigger='press' keycode='32'/>
+  </sprite>
+
+  <sprite proto='briefingOKLrg' name='briefingOK'>
+   <anim.Slave target='briefing' dx='131' dy='210'/>
+   <anim.Button name='button' sound='sounds/button' target='briefing.block' msg='ACTIVATE' all='button-ok' trigger='press' keycode='32'/>
+  </sprite>
+
+  <sprite proto='briefingOK' name='briefingOK'>
+<!--
+   <anim.Slave target='briefing' dx='131' dy='70'/>
+-->
+   <anim.Slave target='briefing' dx='131' dy='180'/>
+   <anim.Button name='button' sound='sounds/button' target='briefing.block' msg='ACTIVATE' all='button-ok' trigger='press' keycode='32'/>
+  </sprite>
+
+  <sprite proto='briefingTitle' name='briefingTitle' text='---' color='FFCC66' size='14' style='b' face='arial'>
+   <anim.Slave target='briefing' dy='10' dx='130'/>
+   <anim.WordWrap name='wrap' max='33' leading='16'/>
+  </sprite>
+
+  <sprite proto='coin'>
+   <anim.Flipbook name='flipper' base='coin' zeros='4'/>
+   <anim.Signal name='signal' target='.flipper' delay='1' min='0' max='15' init='random0_15' loop='true'/>
+   <anim.Motion dir='random360' spd='random200_500' acc='-10'/>
+   <anim.Block name='block' wait='random5_10'/>
+   <anim.Seeker name='seeker' x='530' y='450' block='true' max='20' arrive='die' dur='20'/>
+   <anim.Message target='game.rules' msg='cmd=addtoken' block='true'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='bonuscoin'>
+   <anim.Flipbook name='flipper' base='coin' zeros='4'/>
+   <anim.Signal name='signal' target='.flipper' delay='1' min='0' max='15' init='random0_15' loop='true'/>
+   <anim.Motion dir='random360' spd='random200_500' acc='-10'/>
+   <anim.Block name='block' wait='random5_10'/>
+   <anim.Seeker name='seeker' x='530' y='450' block='true' max='20' block='true' arrive='die' dur='20'/>
+   <anim.Message target='game.rules' msg='cmd=addtoken'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='peg'>
+   <anim.Flipbook name='flipper' base='jellyfish' zeros='4'/>
+   <anim.Signal name='signal' target='.flipper' delay='1' min='0' max='2'/>
+  </sprite>
+
+  <sprite proto='fakeSummary' name='fakeSummary' shape='rect' w='160' h='120' x='250' y='250'>
+   <anim.Clone proto='gameover'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='fakeSpin' name='fakeSpin' shape='rect' w='160' h='120' x='250' y='250'>
+   <anim.Clone proto='gameover'/>
+   <anim.Destroy/>
+  </sprite>
+<!--
+  <sprite proto='tokenTxt' text='0' face='sanserif' size='20' color='FFCC66'>
+   <anim.Seeker x='500' y='450' block='true' max='10' arrive='die'/>
+   <anim.Destroy/>
+  </sprite>
+-->
+  <sprite proto='vac_left' name='vac_left' y='100' x='100'>
+   <anim.slev.Vac name='vac' side='left' inc='4' delay='0' min='30' max='400'>
+   <anim.Flipbook name='flipper' base='fishH' zeros='4'/>
+<!--
+   <anim.Signal name='signal' target='.flipper' delay='1' min='0' max='10' loop='true'/>
+-->
+   <anim.Signal name='signal' target='.flipper' delay='1' list='0,1,2,2,1,0,3,4,5,5,4,3' loop='true'/>
+
+  </sprite>
+
+  <sprite proto='vac_right' name='vac_right' y='400' x='500'>
+    <anim.slev.Vac name='vac' side='right' inc='3' delay='0' min='30' max='400'>
+   <anim.Flipbook name='flipper' base='fish' zeros='4'/>
+<!--
+   <anim.Signal name='signal' target='.flipper' delay='1' min='0' max='10' loop='true'/>
+ -->
+   
+   <anim.Signal name='signal' target='.flipper' delay='1' list='0,1,2,2,1,0,3,4,5,5,4,3' loop='true'/>
+
+   
+  </sprite>
+
+  <sprite proto='bonusMsgBG' name='bonusMsgBG' image='menupieces000' x='CTR' y='CTR' hidden='true'>
+   <anim.slev.Popup w='264' h='110'>
+   <anim.Message target='bonusMsgBG' msg='hidden=false' wait='1'/>
+   <anim.Block wait='40'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='bonusMsg' text='---' color='FFCC66' align='center' size='14' style='b' face='arial'>
+<!--
+   <anim.Slave target='bonusMsgBG' dy='40' dx='130'/>
+-->
+   <anim.Slave target='bonusMsgBG' dy='30' dx='120'/>
+   <anim.WordWrap name='wrap' max='31' leading='16'/>
+  </sprite>
+
+  <sprite proto='bonusMsgOld' face='sanserif' size='20' color='FFCC66' x='CTR' y='400'>
+    <anim.Block wait='10'/>
+    <anim.Motion dir='0' spd='0' acc='50'>
+  </sprite>
+
+  <sprite proto='bonusBlob'>
+<!--
+    <anim.Motion name='bounce' dir='45' spd='0' acc='-50' edge='pass'>
+    <anim.Motion name='gravity' dir='180' spd='1000' acc='150' max='2000' edge='pass'>
+-->
+    <anim.Motion name='bounce' dir='45' spd='0' acc='-20' edge='pass'>
+    <anim.Motion name='gravity' dir='180' spd='700' acc='60' max='1200' edge='pass'>
+    <anim.slev.Floor name='floor' range='10'>
+  </sprite>
+
+  <sprite proto='tickerMsg' text='xxx' color='ffffff' size='12' face='sanserif' x='650' y='494' alpha='true'>
+   <anim.Motion spd='500' dir='270'/>
+  </sprite>
+
+<!--
+  <sprite proto='dnapoof' image='smoke'>
+   <anim.Sound play='sounds/poof'/>
+   <anim.Flipbook name='flipper' base='poof' zeros='4'/>
+   <anim.Signal target='.flipper' delay='1' min='0' max='2' block='true'/>
+   <anim.Destroy/>
+  </sprite>
+-->
+
+  <sprite proto='dnapoof'>
+   <anim.Sound play='sounds/poof'/>
+   <anim.Clone proto='bubble' copies='10'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='eggpoof'>
+   <anim.Flipbook name='flipper' base='Eggblow' zeros='4'/>
+   <anim.Signal target='.flipper' delay='0' min='1' max='4' block='true'/>
+   <anim.Destroy/>
+  </sprite>
+
+ <sprite proto='dnabomb'>
+  <anim.slev.DNABomb/>
+ </sprite>
+
+ <sprite proto='airlock'>
+  <anim.slev.AirLock/>
+<!--
+  <anim.Sound wait='10' loop='sounds/cyclone'/>
+-->
+ </sprite>
+
+ <sprite proto='vacuum' name='powerup'>
+  <anim.slev.Vacuum name='vacuum'/>
+ </sprite>
+
+<!--
+  <sprite proto='ovWarning' name='ovWarning' text='ovWarning' face='sanserif' size='20' color='99ff00' x='50' y='50'>
+  </sprite>
+-->
+
+  <sprite proto='egg' image='Eggblow0000'>
+   <anim.slev.Blob name='blob' special='true'/>
+  </sprite>
+
+  <sprite proto='air' image='lock'>
+   <anim.slev.Blob name='blob' special='true'/>
+  </sprite>
+
+  <sprite proto='root' image='roots'>
+   <anim.slev.Blob name='blob' special='root'/>
+  </sprite>
+
+  <sprite proto='king' image='king'>
+   <anim.slev.Blob name='blob' special='king'/>
+  </sprite>
+
+  <sprite proto='dna' image='dna'>
+   <anim.slev.Blob name='blob' special='true'/>
+  </sprite>
+
+  <sprite proto='vac' image='hoo'>
+   <anim.slev.Blob name='blob' special='true'/>
+  </sprite>
+<!--
+  <sprite proto='pink' image='sque0000'>
+   <anim.slev.Blob name='blob'/>
+  </sprite>
+
+  <sprite proto='red' image='sque0112'>
+   <anim.slev.Blob name='blob'/>
+  </sprite>
+
+  <sprite proto='orange' image='sque0084'>
+   <anim.slev.Blob name='blob'/>
+  </sprite>
+
+  <sprite proto='blue' image='sque0000'>
+   <anim.slev.Blob name='blob'/>
+  </sprite>
+
+  <sprite proto='grey' image='sque0000'>
+   <anim.slev.Blob name='blob'/>
+  </sprite>
+
+  <sprite proto='green' image='sque0028'>
+   <anim.slev.Blob name='blob'/>
+  </sprite>
+-->
+
+  <sprite proto='add'>
+   <anim.Message target='game.rules' msg='cmd=addrow'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='restart' name='restart'>
+   <anim.Block name='block'/>
+   <anim.Destroy target='restartButton'/>
+   <anim.Destroy target='gameover'/>
+   <anim.Message target='game.rules' msg='cmd=restart'/>
+<!--
+   <anim.Clone proto='restart'/>
+   <anim.Destroy/>
+   <anim.Clone proto='exit'/>
+-->
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='gameover' name='gameover' image='gameover' x='292' y='-150'>
+   <anim.Block wait='60'/>
+   <anim.Sound play='sounds/screenin'/>
+   <anim.Motion name='motion' spd='5000' dir='180'/>
+   <anim.Block wait='7'/>
+   <anim.Clone proto='restart'/>
+   <anim.Clone proto='restartButton'/>
+   <anim.Destroy anim='motion'/>
+  </sprite>
+
+  <sprite proto='nextround'>
+<!--
+   <anim.Block wait='60'/>
+-->
+   <anim.Block wait='40'/>
+   <anim.Message target='game.rules' msg='cmd=restart'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='endofgame'>
+   <anim.Block wait='60'/>
+   <anim.Message target='game.rules' msg='cmd=endofgame'/>
+   <anim.Destroy/>
+  </sprite>
+
+  <sprite proto='addButton' name='addButton' text='-click here to add row-' color='0' x='100' y='490'>
+   <anim.Button target='game.rules' msg='cmd=addrow'/>
+  </sprite>
+
+  <sprite proto='winButton' name='winButton' text='-click here to change level-' color='0' x='250' y='490'>
+   <anim.Button target='game.rules' msg='cmd=levcng'/>
+  </sprite>
+
+  <sprite proto='abortButton' name='abortButton' text='-click here to abort-' color='0' x='400' y='490'>
+   <anim.Button target='game.rules' msg='cmd=abort'/>
+  </sprite>
+
+  <sprite proto='pauseButton' name='pauseButton' x='550' y='490'>
+   <anim.Button target='game.rules' msg='cmd=pause' key='p' all='button-ok' trigger='press'/>
+  </sprite>
+
+  <sprite proto='resumeButton' name='resumeButton' x='550' y='490'>
+   <anim.Button target='game.rules' msg='cmd=resume' key='p' all='button-ok' trigger='press'/>
+  </sprite>
+
+<!--
+  <sprite proto='restartButton' name='restartButton' image='buttons000' x='50' y='200'>
+   <anim.Button name='button' target='restart.block' msg='ACTIVATE' up='buttons012' down='buttons013' roll='buttons014' off='buttons015'/>
+  </sprite>
+   <anim.Clone proto='addButton'/>
+   <anim.Clone proto='winButton'/>
+   <anim.Destroy target='addButton'/>
+   <anim.Destroy target='winButton'/>
+   <anim.Destroy target='abortButton'/>
+-->
+
+  <sprite proto='makeButtons'>
+   <anim.Clone proto='pauseButton'/>
+  </sprite>
+
+  <sprite proto='killButtons'>
+   <anim.Destroy target='pauseButton'/>
+   <anim.Destroy target='resumeButton'/>
+  </sprite>
+
+ <!-- sprites -->
+
+  <sprite image='background.jpg' x='292' y='CTR'/>
+
+  <sprite name='rank' image='rank0.jpg' x='62' y='194'>
+   <anim.Clicker name='button' target='game.rules' msg='cmd=rankstats' trigger='press' consume='true'/>
+  </sprite>
+
+  <sprite name='bonusword' x='71' y='311'>
+   <anim.slev.BonusWord name='word'/>
+   <anim.Flipbook name='flipper' base='bonus.jpg' zeros='4'/>
+   <anim.Signal name='flasher' target='.flipper' delay='8' min='6' max='7' loop='true' enabled='false'/>
+  </sprite>
+
+  <sprite name='highlight' image='selector' x='-100' y='253'>
+   <anim.Block wait='1'/>
+   <anim.slev.Highlight name='highlight' enabled='false' edge='nohide'/>
+  </sprite>
+<!--
+ <sprite name='detButton' image='detButtons0000' x='550' y='25'>
+  <anim.Block wait='1'/>
+  <anim.Clicker name='button' target='game.rules' msg='cmd=details' sound='sounds/button' trigger='press'/>
+ </sprite>
+-->
+  <sprite name='game'>
+   <anim.slev.Rules name='rules' config='config/config.txt' csv='config/levellayout.csv' gc='200'/>
+  </sprite>
+
+  <sprite name='chestgems' hidden='true' x='531' y='456'/>
+
+  <sprite name='winind' x='100' y='460' image='crab0000'>
+   <anim.slev.WinInd name='winind' endx='408' walkdist='40'/>
+   <anim.Flipbook name='flipper' base='crab' zeros='4'/>
+  </sprite>
+
+ <sprite name='tokens' x='531' y='403'>
+  <anim.Digits name='digits' dx0='15' dy0='6' dx1='15' dy1='6' dx2='15' dy2='6' base='chestnumbers' zeros='4' suppress='true'/>
+ </sprite>
+
+ <sprite name='roundnum' x='71' y='12'>
+  <anim.Digits name='digits' base='round-numbers' zeros='3' suppress='true'/>
+ </sprite>
+
+ <sprite image='wave-on' name='wave1' x='59' y='32' hidden='true'/>
+
+ <sprite image='wave-on' name='wave2' x='74' y='32' hidden='true'/>
+
+ <sprite image='wave-on' name='wave3' x='89' y='32' hidden='true'/>
+
+<!--  to play bonus game first, move logo cloning into comment area and bonusgame cloning out of comment area
+
+ <sprite clone='bonusgame'/>
+
+-->
+ <sprite clone='logo'/>
+<!--
+  <sprite name='abortButton' w='50' h='20' color='0' x='300' y='40' filled='true'>
+   <anim.Clicker target='game.rules' msg='cmd=abort' trigger='press'/>
+  </sprite>
+-->
+</script>
+

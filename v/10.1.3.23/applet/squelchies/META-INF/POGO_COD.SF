@@ -1,0 +1,1355 @@
+Signature-Version: 1.0
+SHA1-Digest-Manifest-Main-Attributes: CYCADNRyQBBcm7feoK74f8ZyjpU=
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+SHA1-Digest-Manifest: ursXxumMTYWFjSIhNe2p8XFIKe0=
+
+Name: com/pogo/ui2/awt/q.class
+SHA1-Digest: SWfcW0ltTxMa9YWOgimcLaCnqFk=
+
+Name: com/pogo/game/client2/external/j.class
+SHA1-Digest: hKkWLoTOZFfoNpsvtjq2sQhsxvQ=
+
+Name: com/pogo/game/client2/chat/j.class
+SHA1-Digest: +syT9G/gafBxHXxz4wu1NHS0EVo=
+
+Name: com/pogo/game/uitools/badge/a.class
+SHA1-Digest: 8UfOKOw+7jZ8NHu4DRDIixkZezE=
+
+Name: applet/squelchies/sounds/ohno1.au
+SHA1-Digest: 6lKDVcEjAUW8IZN89sS7KArk2LY=
+
+Name: applet/images/chat/newstrip_en.gif
+SHA1-Digest: r7R6qsdZnLHGGEgCCsE9DGXGydQ=
+
+Name: com/pogo/game/client2/chat/f.class
+SHA1-Digest: xnXUZasIwYEVwzxZBqZsDIVtTMA=
+
+Name: com/pogo/util/thin/c.class
+SHA1-Digest: nJ72//xTfX5jwx5rBscXieBlUfY=
+
+Name: com/pogo/game/client2/y.class
+SHA1-Digest: GHSyqBrJSZNee4xhnuFMAlG0VKM=
+
+Name: com/pogo/game/uitools/sprite/a.class
+SHA1-Digest: ZTwNdQlQaVfBHF112MrJrMqcFx4=
+
+Name: com/pogo/game/client2/chat/q.class
+SHA1-Digest: Po8bykLIJ2kioKNbE/7oeZPS0XU=
+
+Name: com/pogo/game/client2/ab.class
+SHA1-Digest: pcDckgPp+NfFuzTSION3DkGQorI=
+
+Name: applet/squelchies/sounds/screenin.au
+SHA1-Digest: CCWVoK9yi2ERDd+O/koskxlawjk=
+
+Name: com/pogo/game/client2/external/a.class
+SHA1-Digest: WC/VGDcFXbbv1oEYiKMAXlF52Zc=
+
+Name: com/pogo/game/client2/chat/r.class
+SHA1-Digest: gOmpgMAQCERQtbUwFqZpG1pnFUw=
+
+Name: com/pogo/game/client2/k.class
+SHA1-Digest: o6F8UQ5rnXpSHwkO3VN/TH1JW/A=
+
+Name: com/pogo/ui2/awt/ak.class
+SHA1-Digest: qHoJ0At2Q2PJ1nlUvSFrsw30iv4=
+
+Name: applet/squelchies/images/piece_hoover01.gif
+SHA1-Digest: x4JtIPpgtqvc10kOmod6DlofV7g=
+
+Name: applet/sounds/premspin/spinloop.au
+SHA1-Digest: ec/2zAX8z1JwWRr/2pcFKJ3GU+s=
+
+Name: com/pogo/game/client2/chat/m.class
+SHA1-Digest: ii6NuZUOrt8Uht1GjYdpIXORBNk=
+
+Name: com/pogo/bz/esg/anim/slev/TextKey.class
+SHA1-Digest: K475UDRyD0jG5hUEvbqmO97/WLM=
+
+Name: applet/squelchies/sounds/nope.au
+SHA1-Digest: fqnCh685bRbA3zNzoqE8qLd3OAg=
+
+Name: applet/images/chat/background-fade-pvt.gif
+SHA1-Digest: p0soPtgujHvYAikzt7O88FPNoPQ=
+
+Name: applet/squelchies/sounds/runaway3.au
+SHA1-Digest: RxSCDYfM3YRa/rmYqcFsLt5nGAg=
+
+Name: applet/squelchies/images/combo.jpg
+SHA1-Digest: VIBNlLreT5nJApoZbR0LNn4Y41Y=
+
+Name: com/pogo/util/thin/k.class
+SHA1-Digest: foINp6W46BPUFsPJunKCrWA6/4o=
+
+Name: com/pogo/besl/thin/avatar/k.class
+SHA1-Digest: fLyQFJ8DCeRtnL9xjllju97vXlw=
+
+Name: com/pogo/game/client2/ak.class
+SHA1-Digest: BC9TsGTOrDxNhcI0zKjKzJP31e8=
+
+Name: com/pogo/game/uitools/image/d.class
+SHA1-Digest: Ff4taPqUxrc8SmBcMOE1yj0m/MY=
+
+Name: applet/sounds/premspin/round.au
+SHA1-Digest: 0+gl2xIPKXOtXJ+x4n4ioVW8Pgs=
+
+Name: com/pogo/ui2/awt/g.class
+SHA1-Digest: aqMLS2D5JEwYc4uvFFzsScoL4GM=
+
+Name: applet/squelchies/sounds/holycow3.au
+SHA1-Digest: Hwk4yuxHctAAi/oglA6dGmZSIVs=
+
+Name: com/pogo/util/applet/a.class
+SHA1-Digest: enOycjCccprtxXcltrVxFfYGsNw=
+
+Name: applet/squelchies/images/squenumbers.gif
+SHA1-Digest: ML64+7FNGHiNQrpFdFWhmfH/fs8=
+
+Name: com/pogo/game/uitools/badge/b.class
+SHA1-Digest: I8VKp7xpX1vr2e/L5FzRmGGumOs=
+
+Name: applet/images/premspin/tokens.gif
+SHA1-Digest: t3l4S251VZcUxAXfbpsHiuNJcLY=
+
+Name: com/pogo/besl/thin/avatar/m.class
+SHA1-Digest: 5JNAVR0MQA+rnMQp/poht/C17nk=
+
+Name: com/pogo/game/uitools/sprite/k.class
+SHA1-Digest: ihtvejmIsu2+39C2QfdMzSou6ow=
+
+Name: applet/images/premspin/right-flag.gif
+SHA1-Digest: lw6Zkgyw9GGIhB5jSRoLdSMCRsM=
+
+Name: com/pogo/util/thin/a.class
+SHA1-Digest: lNLFvsB/H44IOblTsOIseoxeEWg=
+
+Name: applet/images/premspin/spinner-frame.gif
+SHA1-Digest: Ad8lR4XaL0A7UXePBMoeowFOsng=
+
+Name: com/pogo/ui2/awt/o.class
+SHA1-Digest: zEOyWsD+mheF/FGYc8Zq0SsDYOM=
+
+Name: com/pogo/util/thin/d.class
+SHA1-Digest: 81mgjAprlznewyPOzCzLSkjTKPc=
+
+Name: com/pogo/game/client2/a.class
+SHA1-Digest: 98cUZFNvW5C8JJ3By0dpWO7IWAA=
+
+Name: applet/squelchies/sounds/button.au
+SHA1-Digest: d7QP0ozLD/WYzLXTvCJMEYu5jk4=
+
+Name: applet/squelchies/images/menupieces.gif
+SHA1-Digest: dSpAtKmUpf6uFCUxagRD0BFq6m8=
+
+Name: com/pogo/bz/esg/anim/slev/Floor.class
+SHA1-Digest: dio5HmMAFNCsYIaf+VpzlckaXk4=
+
+Name: applet/sounds/premspin/jackpot.au
+SHA1-Digest: 5LWUqzt/5Fn9flOGgjLu5rcxZzk=
+
+Name: com/pogo/bz/esg/anim/Clone.class
+SHA1-Digest: voQVrLqcpRSvYri3+QX0sIsIfkg=
+
+Name: applet/squelchies/sounds/walkure.au
+SHA1-Digest: PRR+ET3zzgArevljpgvjJ+z1UL8=
+
+Name: com/pogo/bz/esg/sprite/i.class
+SHA1-Digest: jl/CZIugkH29j4tOM35UUKNBJzg=
+
+Name: applet/squelchies/images/bucket-front.gif
+SHA1-Digest: 8rVoCX5+UZDCKYmS+lcdp/0qLqM=
+
+Name: applet/squelchies/images/title.jpg
+SHA1-Digest: 5oAdG3S14i2B9gQEc6CuZMfphCM=
+
+Name: com/pogo/ui2/awt/aa.class
+SHA1-Digest: HN04oMAR67YfThld618dxPQsbVc=
+
+Name: com/pogo/external/psi/d.class
+SHA1-Digest: oRbBtwsUBEYkBha0roxlcXTeJIw=
+
+Name: applet/images/chat/slider-bar-grip.gif
+SHA1-Digest: Va159sRdnsttCqnox9ijEfbERYg=
+
+Name: com/pogo/bz/esg/sprite/b.class
+SHA1-Digest: OYelbT4oPV2tlbQf1N36oxPIfS4=
+
+Name: com/pogo/game/client2/v.class
+SHA1-Digest: 6sODkfYDBMoca5LlFedGo7cezfY=
+
+Name: com/pogo/game/client2/chat/h.class
+SHA1-Digest: d1vaAlbxu9oajy75PbCFGhp1InE=
+
+Name: com/pogo/game/client2/p.class
+SHA1-Digest: wbPWet1o9pxgNVumWtLOjVitufg=
+
+Name: com/pogo/bz/esg/slev/c.class
+SHA1-Digest: 6j6zZcIY8yT6BKQ4zcyYrilUv1U=
+
+Name: com/pogo/game/client2/ad/IntermissionApplet.class
+SHA1-Digest: xhJAPvXJUDDhu7F7w6etba9+GIM=
+
+Name: com/pogo/bz/esg/anim/Destroy.class
+SHA1-Digest: dBzd/J/MjrCPXRqjJE1ZycsPzbM=
+
+Name: com/pogo/bz/esg/slev/SQApplet.class
+SHA1-Digest: H1+809isuihpabdXQ1jTwAybBYI=
+
+Name: com/pogo/ui2/awt/anim/a.class
+SHA1-Digest: bpB7b8PzMUmJnm+FskRWkvwO0u0=
+
+Name: applet/squelchies/sounds/getem3.au
+SHA1-Digest: drJSrq3ARClNmx6lok3OduVyCj8=
+
+Name: com/pogo/external/page/a.class
+SHA1-Digest: noCE9Em1unaHVgR775Fl1IVLlao=
+
+Name: com/pogo/util/thin/e.class
+SHA1-Digest: stNQi7MnPngppkiDy0zhYCZvA3E=
+
+Name: com/pogo/game/client2/chat/e.class
+SHA1-Digest: YM//wl+2y9U26gkSranInbvsQDg=
+
+Name: com/pogo/bz/esg/anim/FrameRateMonitor.class
+SHA1-Digest: O0IL2CNDY/ui7ri4GGU3leashTg=
+
+Name: applet/squelchies/images/button-no.gif
+SHA1-Digest: VFpUoWHXvYQKPCLt10+w9r3ypO0=
+
+Name: com/pogo/bz/esg/util/o.class
+SHA1-Digest: SEyGUZLyFUdJ7xl+K5qnADQ+yqo=
+
+Name: com/pogo/util/log/a.class
+SHA1-Digest: 5VZKC2O5CF8hmF2ZRvxlMyQ5uJA=
+
+Name: com/pogo/game/client2/d.class
+SHA1-Digest: 6L69O4vQjiDhuAMkm77TUReoCmo=
+
+Name: com/pogo/util/thin/j.class
+SHA1-Digest: KbPtSQyszhAhCSGoV33RBV21kis=
+
+Name: com/pogo/game/uitools2d/widget/c.class
+SHA1-Digest: QrdRqXaZVVA9QD1BqgHgnmf5WuY=
+
+Name: com/pogo/ui2/awt/n.class
+SHA1-Digest: EAnSENYWrRuPCe4qLhnMS32Sngk=
+
+Name: com/pogo/ui2/awt/u.class
+SHA1-Digest: QoS9TPpiF5issp3V/kdJfngxSmg=
+
+Name: applet/squelchies/sounds/ohno4.au
+SHA1-Digest: /0TR89EuxkgkXiqwrA3htxwCoDU=
+
+Name: applet/squelchies/sounds/matchchain.au
+SHA1-Digest: pn/HZxMlKzRUj0FQnCD+eaacOQs=
+
+Name: com/pogo/besl/thin/avatar/d.class
+SHA1-Digest: MqLTI08kecgOisjdf81GdiMruN0=
+
+Name: com/pogo/bz/esg/util/a.class
+SHA1-Digest: ozd6zOQX1/LELKs4DbH47JoBXAw=
+
+Name: applet/images/premspin/tv.gif
+SHA1-Digest: zFcummaVOx425Uz7rNDWca0nzEU=
+
+Name: com/pogo/game/client2/w.class
+SHA1-Digest: PcCqTQLiAGjbd6YuWhgH4YsOOAo=
+
+Name: com/pogo/bz/esg/anim/slev/Warning.class
+SHA1-Digest: gwbDZx/Ja8i8HF6JiBn5NcyCiTE=
+
+Name: com/pogo/game/client2/external/g.class
+SHA1-Digest: qhuLaaXVhUNg9acU27n3VBjPSK8=
+
+Name: com/pogo/game/client2/chat/l.class
+SHA1-Digest: pPc139kE0m71Sfm1lsdy4KQYSkU=
+
+Name: com/pogo/bz/esg/anim/Translate.class
+SHA1-Digest: b79CNcEuxZpvVhpQhLJgpHBbnJM=
+
+Name: applet/squelchies/images/button-yes.gif
+SHA1-Digest: oWHy1XnGXeb8oJFOfZJN7MkC8+M=
+
+Name: com/pogo/ui2/awt/l.class
+SHA1-Digest: VbPisZf1RQa/hKOlc3WdHcEPAEo=
+
+Name: com/pogo/game/client2/e.class
+SHA1-Digest: R8mHQeqxdMTJYxx2blFAGQML+ZY=
+
+Name: applet/images/chat/welcome.jpg
+SHA1-Digest: K0kxZtWyyEm8qkeOFu9aUnHfSOA=
+
+Name: com/pogo/bz/esg/anim/Sound.class
+SHA1-Digest: aht+DCFutukX9j7RWGLfcA9nxtI=
+
+Name: com/pogo/game/client2/chat/k.class
+SHA1-Digest: gfXOKuQxv2qqdlDYEkKoOG1knAs=
+
+Name: com/pogo/game/client2/c.class
+SHA1-Digest: ukFVmHXKz96cCUVgOgJhueE28QU=
+
+Name: com/pogo/game/client2/ai.class
+SHA1-Digest: /OtREn0pmUEWiRsGNEGb3TPh9pc=
+
+Name: com/pogo/bz/esg/sprite/d.class
+SHA1-Digest: n9qN7DBTJOw7fTdwQXl6yrsJ7SE=
+
+Name: applet/images/premspin/left-flag.gif
+SHA1-Digest: cw7/A5fxsvJogLAdOuJe/BGt0hw=
+
+Name: com/pogo/game/uitools2d/widget/b.class
+SHA1-Digest: jfCzvswyOhs6+jdFenKBKMf1lNM=
+
+Name: applet/squelchies/sounds/cheer.au
+SHA1-Digest: R8/8dLWenyWQ22ttmUxSRc1UTJ4=
+
+Name: com/pogo/bz/esg/anim/slev/Jitter.class
+SHA1-Digest: honX0M0h/mf3TNdbWrNxpMe+QCo=
+
+Name: com/pogo/besl/thin/avatar/f.class
+SHA1-Digest: LK4Bv9Wm8vAqmkdls0vjFHY38xk=
+
+Name: com/pogo/bz/esg/sprite/e.class
+SHA1-Digest: lCxco+nPJ17MlMSX6Ztm7OHtV40=
+
+Name: applet/images/chat/icons-gf2.gif
+SHA1-Digest: NXpV316VwC7GgKIfsMbPrnoqffw=
+
+Name: com/pogo/game/client2/guest/f.class
+SHA1-Digest: irB50fGTliRwGm3Woqtl40ADsNQ=
+
+Name: com/pogo/game/client2/guest/g.class
+SHA1-Digest: TId3xoLC8Z1sCNB96ojDdperB2w=
+
+Name: com/pogo/external/psi/a.class
+SHA1-Digest: E54B7Iiei2NOGjKXoR1l40Ebins=
+
+Name: com/pogo/game/uitools/badge/g.class
+SHA1-Digest: OkyMwGJR6sm36yI4Vfo75F/XVXE=
+
+Name: applet/images/chat/onepix_background_13h.gif
+SHA1-Digest: qJrTdU4TrJaUrJ1/qpY/H2RB5OE=
+
+Name: applet/squelchies/sounds/getem5.au
+SHA1-Digest: B3W/c7ZqiRcbc3pm+NEQO6xA8tg=
+
+Name: applet/squelchies/sounds/getem2.au
+SHA1-Digest: qYkW1Y7Tvac+fHdj/fSsy0KlroI=
+
+Name: applet/squelchies/images/wave-on.gif
+SHA1-Digest: CgN3abplkeMWWlz8o5hOwLNkres=
+
+Name: applet/images/premspin/left-confetti.gif
+SHA1-Digest: 33xbtDbXpv90bR5n6RqG/V+bycc=
+
+Name: applet/squelchies/images/squestrip0.gif
+SHA1-Digest: nTYOaCkIBoOpWroNe5qz1Px9bQI=
+
+Name: com/pogo/external/page/b.class
+SHA1-Digest: KDrTcwXkfe842pPgl83sP7yhpl8=
+
+Name: applet/squelchies/sounds/coin.au
+SHA1-Digest: 4Fy9iRyv8EUXIDnxdUTo53xI+qM=
+
+Name: applet/squelchies/sounds/runaway4.au
+SHA1-Digest: 0ei459ksv8P6mwCFizz2Rr7n7cQ=
+
+Name: com/pogo/game/client2/external/d.class
+SHA1-Digest: eo48UKuS2JHR56g0OKVoWfoNgao=
+
+Name: com/pogo/game/uitools/badge/c.class
+SHA1-Digest: TCGTlCR52C47h+V/GD1FM+lvkdA=
+
+Name: com/pogo/bz/esg/anim/slev/Popup.class
+SHA1-Digest: /e9hm8HPKPMRx+N2hkcZzWkQixQ=
+
+Name: com/pogo/external/page/c.class
+SHA1-Digest: kN05ECaK/OkdUotlhEBFBe7/HCE=
+
+Name: com/pogo/game/client2/ag.class
+SHA1-Digest: OYW88qJiLHUI4fJnmzJYVrGly2U=
+
+Name: com/pogo/ui2/awt/ag.class
+SHA1-Digest: LNVDH9qVbwqXGNz+LDK5+rQfvGQ=
+
+Name: com/pogo/bz/esg/anim/Anim.class
+SHA1-Digest: Ut/5BJ1cSIs/flkPoIOwcCJVQwQ=
+
+Name: com/pogo/game/client2/chat/c.class
+SHA1-Digest: yMToOF/8AtCNfeepC3oRFJsLhyU=
+
+Name: applet/squelchies/sounds/poof.au
+SHA1-Digest: VorF4eVaUzUG7oUhndAaHRL5zag=
+
+Name: com/pogo/bz/esg/anim/slev/Attacker.class
+SHA1-Digest: eZ0YrupC2kS+J0Bqq0NS6Ns5Q0A=
+
+Name: com/pogo/bz/esg/anim/Seeker.class
+SHA1-Digest: AGs6ndBQO3mxR40V6z8E7NCPXXY=
+
+Name: com/pogo/ui2/awt/anim/d.class
+SHA1-Digest: bnvwxvzNXz25EOO3txwSkC7mtWg=
+
+Name: applet/sounds/premspin/soundbtnaol.au
+SHA1-Digest: tQZlajwZO9BmUxQwsPDJ6KIP0Bg=
+
+Name: com/pogo/game/uitools2d/widget/a.class
+SHA1-Digest: VWKukEjwQ7e6ODxLFog1pTa7cKY=
+
+Name: com/pogo/util/applet/ThirdPartyAppletContainer.class
+SHA1-Digest: d+UZhJVpl9+idb6abL+/5Y7O9fo=
+
+Name: applet/squelchies/images/piece_dna02.gif
+SHA1-Digest: 8pkY7ktredCLTDdZynC2rwnkyc0=
+
+Name: com/pogo/ui2/awt/p.class
+SHA1-Digest: j5d9sDZbV8cz2Fcos3RYVEoKJr0=
+
+Name: com/pogo/game/uitools/badge/d.class
+SHA1-Digest: IsvwRJHYaexPLQifPrC8kDQCSfc=
+
+Name: com/pogo/game/client2/external/l.class
+SHA1-Digest: +xUiX50icpiIQnHXVVI8Ba1vQrY=
+
+Name: com/pogo/ui2/awt/k.class
+SHA1-Digest: +gPAEVdp/ZAx8nBItNrnnHK/7Lk=
+
+Name: applet/images/premspin/right-antenna.gif
+SHA1-Digest: b7E7nUdvQEWg4ijZOSwyeX0fkUM=
+
+Name: com/pogo/ui2/awt/v.class
+SHA1-Digest: P3F4i31qI/JHVeL/z1azOq8TQvM=
+
+Name: com/pogo/ui2/awt/t.class
+SHA1-Digest: QD1Yeq+/4L8r13ln4b7sKmpYeOU=
+
+Name: com/pogo/ui2/awt/y.class
+SHA1-Digest: 0OgeaDcFNtszsPxwqQqrbiPCz6w=
+
+Name: com/pogo/game/client2/external/e.class
+SHA1-Digest: 90JDqOypv2/ZdS70DUZeauYOP4M=
+
+Name: applet/sounds/premspin/horns.au
+SHA1-Digest: A+NBQxyK+G6z5gpQ24n0YOCYGN8=
+
+Name: com/pogo/besl/thin/avatar/c.class
+SHA1-Digest: Vv7JtlBsUsaA6839fit6MLoesGY=
+
+Name: com/pogo/game/client2/guest/a.class
+SHA1-Digest: 1CAEAsd0OrMG5E/mzy1XXtQUZok=
+
+Name: com/pogo/besl/thin/avatar/l.class
+SHA1-Digest: XgQR3ieXq5qUq+hsqwVbcioZGdc=
+
+Name: applet/images/premspin/right-horn.gif
+SHA1-Digest: mEyMr3rInFR+9fEinmxnx1krnuA=
+
+Name: com/pogo/game/client2/aa.class
+SHA1-Digest: KFz2krjdZNNZ0K6D1WpBlKVZol0=
+
+Name: com/pogo/ui2/awt/z.class
+SHA1-Digest: 6RW80+nOv2Uebmcg8priZNsd8Y4=
+
+Name: applet/squelchies/images/jellyfish.gif
+SHA1-Digest: 7s6sAyIO/mkNiFVBXw/VWgj2CGI=
+
+Name: com/pogo/bz/esg/util/n.class
+SHA1-Digest: ahky33MICJecQleqVBPOJ0LdA/w=
+
+Name: com/pogo/game/client2/guest/i.class
+SHA1-Digest: xg4SrwcMvZjij27dpFJJV4DhNZQ=
+
+Name: applet/sounds/premspin/counteraol.au
+SHA1-Digest: jstC8laQ4XdoBmtg+Yvy5aSCF0w=
+
+Name: com/pogo/bz/esg/anim/Slave.class
+SHA1-Digest: Cz9Rk8+zv++tucHRo2vyJUQc+q0=
+
+Name: com/pogo/game/client2/i.class
+SHA1-Digest: exhi79+Z8iIpn9OdGDSPlxWEps8=
+
+Name: applet/images/premspin/gears.gif
+SHA1-Digest: Hao2TEd+p0BknHibZFhYrvBkDW4=
+
+Name: com/pogo/ui2/awt/af.class
+SHA1-Digest: 8Q8TbJ7rBgITC8YBaDfyZhYjnyE=
+
+Name: com/pogo/game/client2/external/f.class
+SHA1-Digest: i78zQ6CozJ/DaqvvbYslwIuN5UE=
+
+Name: applet/images/premspin/left-tube.gif
+SHA1-Digest: WanpHAAp5Tusrb5MxCcIyj9tIwk=
+
+Name: com/pogo/bz/esg/util/l.class
+SHA1-Digest: rTeoEWP+k2nrNrqJi2iF0zGL8Ns=
+
+Name: applet/sounds/premspin/spinneraol.au
+SHA1-Digest: 1++Nb+9jzSnMMeydVvWeZFsG728=
+
+Name: com/pogo/ui2/awt/s.class
+SHA1-Digest: Vwu8CksLW7BpsHDd/dYLm8e7x8o=
+
+Name: com/pogo/game/client2/shell/ShellApplet.class
+SHA1-Digest: qL85Ss4Mc8wTx5NZjbXWalbLwEg=
+
+Name: applet/images/premspin/buttons.gif
+SHA1-Digest: qCl6brvjd2M4+tEDgk2/dR/2l9U=
+
+Name: com/pogo/besl/thin/avatar/i.class
+SHA1-Digest: IwuaKLCKq0BYBR/skWXBgOi4xxk=
+
+Name: com/pogo/bz/esg/anim/slev/Bucket.class
+SHA1-Digest: DBeQqHGYwcv6bVMXJ6u+hUPlYiI=
+
+Name: com/pogo/client/loading/Applet.class
+SHA1-Digest: uSX0MAwsyQAxcFgNaOLxuA5mkrA=
+
+Name: com/pogo/game/client2/af.class
+SHA1-Digest: I9/heMZOrePJEKdoCQ40deuTLD4=
+
+Name: com/pogo/bz/esg/anim/Button.class
+SHA1-Digest: 6H8tLKKp9hTv7XpgLl/xRluaW0w=
+
+Name: com/pogo/game/client2/external/i.class
+SHA1-Digest: 1qxclim8CiL0uhAk9nL6tSTRArY=
+
+Name: applet/squelchies/sounds/bonusstart.au
+SHA1-Digest: 3ipfPwygHWr4t2BOM2Euc/pic/U=
+
+Name: applet/squelchies/sounds/charge2.au
+SHA1-Digest: qinReaYKoOP3H3YNTC7pltmoxoE=
+
+Name: com/pogo/game/client2/chat/a.class
+SHA1-Digest: I9q2NfLMkSDyELYGMJUI4gHRTbQ=
+
+Name: com/pogo/game/client2/aj.class
+SHA1-Digest: rBm0fd4pRQp9DB0bBu1Xpi5opVs=
+
+Name: applet/squelchies/images/crab.gif
+SHA1-Digest: sREtEQu3GD6fz31lqTZe2EPAvR8=
+
+Name: applet/squelchies/images/chestnumbers.gif
+SHA1-Digest: nFmRBQgl6s8RRrqcSF7WwX8/iGw=
+
+Name: applet/sounds/premspin/Positiveding.au
+SHA1-Digest: 8XfLoHAHTzDXTnYLrIOR3oIYtK4=
+
+Name: applet/squelchies/images/combo-blank-bonus.gif
+SHA1-Digest: ldG4YgGXMPEWZDoEIfqxDhOtIks=
+
+Name: com/pogo/ui2/awt/x.class
+SHA1-Digest: yDScGB4KjoHLDlrwh1PYd4UYfjM=
+
+Name: com/pogo/game/uitools/sprite/j.class
+SHA1-Digest: MNZxr9+fdBaXGpm2Z2Kkpw8bjfI=
+
+Name: com/pogo/bz/esg/sprite/h.class
+SHA1-Digest: 2vbMVXJWAHs9ohYe2S07t7rBQis=
+
+Name: com/pogo/bz/esg/sprite/j.class
+SHA1-Digest: AmX8ba08qzrU/5Jjg+f21OnqwGI=
+
+Name: com/pogo/game/client2/ae.class
+SHA1-Digest: Xf/Ym4m5kyqM4Nf3jgHJJn3FaGM=
+
+Name: com/pogo/game/client2/shell/b.class
+SHA1-Digest: tPzx8H0vHfI6vNGdTa980GduSZM=
+
+Name: applet/images/squelchies/sidebg.jpg
+SHA1-Digest: TeBcqIYHNOgtwNZ91zpu3zkmaes=
+
+Name: com/pogo/game/client2/external/c.class
+SHA1-Digest: 9nQMmZ2De43CC9lI5H/jqi2/2jc=
+
+Name: com/pogo/game/common/a.class
+SHA1-Digest: i9T3a0HkRQnLfpSz9ImLwkzBj0I=
+
+Name: com/pogo/bz/esg/anim/Preload.class
+SHA1-Digest: 98yBItWLW+B8hU0rjZRtuUGBLgY=
+
+Name: META-INF/assets.txt
+SHA1-Digest: Db5PZB/wG7te8w/QMVKxuQyO1Ho=
+
+Name: applet/images/avatar/avatarghost-m.gif
+SHA1-Digest: Ih3d/NNgMyPprOmh/ZXu6nC8i+M=
+
+Name: com/pogo/external/util/a.class
+SHA1-Digest: mIuQuIZcWSiwY+lJKODnzZdtByE=
+
+Name: com/pogo/game/client2/experience/a.class
+SHA1-Digest: A2EWVmVxrk8wQugpudsmXgAwl44=
+
+Name: com/pogo/besl/thin/avatar/a.class
+SHA1-Digest: brWQvnbC1vh8jUxjyWrO4SjC6VQ=
+
+Name: com/pogo/game/client2/chat/s.class
+SHA1-Digest: SPrOFmwoWmEKZxR82Xzz7Nt25qM=
+
+Name: applet/sounds/premspin/x2aol.au
+SHA1-Digest: OXS020NoUFRSmjC4CH79FMYOB00=
+
+Name: applet/squelchies/images/piece_dna01.gif
+SHA1-Digest: VdMzD2kJ6Y5uH08PYKjAtFji8qg=
+
+Name: com/pogo/game/uitools/sprite/p.class
+SHA1-Digest: QLRHVtgXLpg1e6aB/77HxAr2Lrs=
+
+Name: com/pogo/external/psi/f.class
+SHA1-Digest: njrixS2v/o5VnsIwdOX3oHEyiYk=
+
+Name: com/pogo/bz/esg/util/k.class
+SHA1-Digest: jOoPkAYRqyS4Goh9WkDZiVw5qwY=
+
+Name: com/pogo/ui2/awt/anim/b.class
+SHA1-Digest: F8u206GgmZaruaRHAH7n+lLxrl0=
+
+Name: com/pogo/bz/esg/sprite/c.class
+SHA1-Digest: jMH0IS0W0jiX3fWo0VGl8rGeJcw=
+
+Name: com/pogo/game/client2/chat/n.class
+SHA1-Digest: vM1nCJeouLy6I0medHOf0Cb0SBo=
+
+Name: applet/squelchies/sounds/ohno3.au
+SHA1-Digest: KR36sznbyHnrQN/JtTG26WnOBDE=
+
+Name: com/pogo/game/client2/guest/k.class
+SHA1-Digest: aOikmBN/WylluKMpi5KzJNcKCm0=
+
+Name: com/pogo/bz/esg/anim/Sys.class
+SHA1-Digest: zQNlESgV3/t3xn0rwQqIYZk7OeA=
+
+Name: com/pogo/util/applet/f.class
+SHA1-Digest: 6E7eZ4sORHjGsQ6AFTx+nXOfYt4=
+
+Name: applet/squelchies/sounds/matchbig.au
+SHA1-Digest: b9P+2sTmDlzuQnq+PyTpNIx1cPI=
+
+Name: applet/squelchies/images/piece_whirlwind01.gif
+SHA1-Digest: 1NkbV13UH7IC0m5T70n7JHbqzI4=
+
+Name: applet/images/chat/onepix_background_20h.gif
+SHA1-Digest: GWNMSA5EaS5Kg88TP0dWWd6aOC8=
+
+Name: applet/images/premspin/right-confetti.gif
+SHA1-Digest: fbuIoiWFASiD79vYbiS/9v/tOLw=
+
+Name: applet/squelchies/images/overlay-crown.gif
+SHA1-Digest: U9Pjcs0WPg0C4O7S6PpzBOd2WdY=
+
+Name: applet/squelchies/sounds/oneking.au
+SHA1-Digest: Nk4yle4khUNWpN1uZMPSmOKi4Rs=
+
+Name: com/pogo/external/psi/c.class
+SHA1-Digest: 4GDfUYy/C1+dU+DVJddDiNVP4pE=
+
+Name: com/pogo/util/applet/k.class
+SHA1-Digest: 3Bv1HdvZonPBqMWUHbBdSpE25OE=
+
+Name: com/pogo/util/applet/i.class
+SHA1-Digest: UG2y+k4WIXp6Z5UUhMsQ59fiHds=
+
+Name: applet/squelchies/images/selector.gif
+SHA1-Digest: uMVZR5JiKL/nAeq9EKr9FFdMuaI=
+
+Name: applet/images/avatar/avatarghost-f.gif
+SHA1-Digest: Qeri2y5vJ22n3IuDhL0mfhWlh5U=
+
+Name: com/pogo/bz/esg/util/p.class
+SHA1-Digest: +WPnKFaDL10jsiI7MwR6TdfRqaw=
+
+Name: applet/squelchies/sounds/screenout.au
+SHA1-Digest: TJx7H77sz+QcnOri8nx+SZjBdPc=
+
+Name: com/pogo/bz/esg/slev/b.class
+SHA1-Digest: mRX0jxr4qmZyBNJ+35CwYyHXMXE=
+
+Name: com/pogo/game/client2/m.class
+SHA1-Digest: zv4DDcKCUAMQsXglTUqYlkfxPjA=
+
+Name: com/pogo/game/uitools/sprite/f.class
+SHA1-Digest: 7MLxMb5RiqPeMkCOxhEGJm3RUSs=
+
+Name: applet/squelchies/images/bubble.gif
+SHA1-Digest: 6p3jrrTxpeW/JengNfW9moeO3A0=
+
+Name: com/pogo/besl/thin/avatar/g.class
+SHA1-Digest: irT1XrFv/6rR5wQHPXmYFRf9XXQ=
+
+Name: com/pogo/bz/esg/anim/Message.class
+SHA1-Digest: F8AnVebeubAgY5kMFqHhSSxut94=
+
+Name: applet/images/premspin/wheel.gif
+SHA1-Digest: kobe0xUoR/OgcqqxgHoyltqh0r4=
+
+Name: com/pogo/external/psi/e.class
+SHA1-Digest: RZIxSm38BCbroc6YcNHszghqDiQ=
+
+Name: applet/squelchies/images/Eggblow.gif
+SHA1-Digest: E6CXn0xStOV6QgyXoPwUqbsWCfc=
+
+Name: com/pogo/game/client2/r.class
+SHA1-Digest: HsqHA90f6TadYKEhvjmqm/VGbFE=
+
+Name: com/pogo/game/client2/ac.class
+SHA1-Digest: iSLDlzir5P9S6Aj1PwA3jUPBZeg=
+
+Name: com/pogo/game/uitools2d/widget/d.class
+SHA1-Digest: ZTBnk26T14XGKlZkLhoJ9ErOTYA=
+
+Name: com/pogo/bz/esg/anim/slev/BonusWord.class
+SHA1-Digest: aTqJzErAEaMiGBDTziFYjmzCn0o=
+
+Name: com/pogo/external/page/e.class
+SHA1-Digest: LB2HfU8FooDxuMrpgpu5TUsHBPM=
+
+Name: com/pogo/ui2/awt/i.class
+SHA1-Digest: YJw6+QwFDfcuVjawATLMURS22g4=
+
+Name: com/pogo/bz/esg/anim/slev/Blob.class
+SHA1-Digest: YdswmrKsGgZV4ZFSxpZbsCmNi6M=
+
+Name: applet/sounds/premspin/confetti.au
+SHA1-Digest: jA06C2OKM1uY1LVLbKKDj8okGa0=
+
+Name: applet/squelchies/sounds/catch.au
+SHA1-Digest: X3O3UR0usTXgtQFZMCt7S3OU8+I=
+
+Name: com/pogo/game/client2/external/h.class
+SHA1-Digest: djHguMtcRI/CfM+hOtzQ5uebdhM=
+
+Name: com/pogo/build/Version.class
+SHA1-Digest: C9Y7gmxg8XXAn6oIlS4K88c3gRk=
+
+Name: com/pogo/game/client2/chat/b.class
+SHA1-Digest: S2Efw5oMjDnSu1r6hfMb+N/CuXw=
+
+Name: applet/squelchies/images/squestrip2.gif
+SHA1-Digest: wkK27NWhGMvVeLIubMgrv0ZX18o=
+
+Name: applet/squelchies/sounds/getem1.au
+SHA1-Digest: 6oQlsm9IgtngtfXs25Vs87n8xw4=
+
+Name: com/pogo/game/uitools/sprite/d.class
+SHA1-Digest: f8X1cRmLPUZeabvsE0uSuXWBnls=
+
+Name: applet/squelchies/images/button-ok.gif
+SHA1-Digest: uAb4cNUPAShAFbK1yjRfkdeRNoM=
+
+Name: com/pogo/ui2/awt/c.class
+SHA1-Digest: cbzZBS2PnNNEk3twFenYaFqBzB4=
+
+Name: applet/squelchies/images/bucket-back.gif
+SHA1-Digest: V8VlM7U6raFzkM7MT1Y/mKDWhY0=
+
+Name: com/pogo/game/client2/guest/h.class
+SHA1-Digest: tZavxDzUiHZT/DmaFybjckst2MQ=
+
+Name: com/pogo/ui2/awt/h.class
+SHA1-Digest: 18o6uz25tupwGtFfgK/oQIqRcBg=
+
+Name: com/pogo/ui2/awt/m.class
+SHA1-Digest: agg5ILF4R/CSUSnsn+UUJJAqk64=
+
+Name: com/pogo/bz/esg/util/g.class
+SHA1-Digest: m5UYF6m1oSkrcibau5eL0ixN2Xo=
+
+Name: com/pogo/bz/esg/util/e.class
+SHA1-Digest: rtz5XGvYgL+DjzOztyRZaCykoVA=
+
+Name: com/pogo/game/uitools/image/b.class
+SHA1-Digest: Qw4y0IkbCTn50Qd/RwiOpI4tGKE=
+
+Name: com/pogo/besl/thin/avatar/h.class
+SHA1-Digest: af6ij8W9hpxdAuDrsxj7tbf8EiY=
+
+Name: com/pogo/ui2/awt/ab.class
+SHA1-Digest: +/LGQeXNv6GGV3QOHj5wIPBxKsU=
+
+Name: com/pogo/game/uitools/sprite/c.class
+SHA1-Digest: llV9SN8Tv7nJCg6IwdtE9J/DIzA=
+
+Name: com/pogo/ui2/awt/ae.class
+SHA1-Digest: zFtyKLITNCrjuwGZNKvqoe9V3bQ=
+
+Name: com/pogo/game/client2/g.class
+SHA1-Digest: jMWBYP5W4ML/O4WjZ8Y0J4bcNpg=
+
+Name: applet/images/squelchies/interface.gif
+SHA1-Digest: 029yPe2z5lvp5uUIWBrzcp494Ao=
+
+Name: com/pogo/ui2/awt/b.class
+SHA1-Digest: 7Tkc/AEzDBNAg/PCSlGL+3f/kGo=
+
+Name: com/pogo/util/thin/g.class
+SHA1-Digest: VNDd/acfOq68coH4I37az9Zsq/U=
+
+Name: applet/squelchies/images/bonus.jpg
+SHA1-Digest: j8xw9wGbNGmOo/nioPqB8OteBzA=
+
+Name: applet/squelchies/sounds/getem4.au
+SHA1-Digest: 8Axfug9bqSHFuCcUYBeIH+pkj74=
+
+Name: com/pogo/bz/esg/sprite/a.class
+SHA1-Digest: PSL6rlaE7rUPtnyRgZPV4xNx0xc=
+
+Name: com/pogo/ui2/awt/ah.class
+SHA1-Digest: HGAVK5g0niCinarPxIDgSODWB+8=
+
+Name: applet/sounds/premspin/flags.au
+SHA1-Digest: A9FhGrgn10JklhmRt2/pcTYt8YY=
+
+Name: com/pogo/ui2/awt/ai.class
+SHA1-Digest: UHl0WRn15WJfHO/kXrcKKRk9HvU=
+
+Name: com/pogo/bz/esg/slev/d.class
+SHA1-Digest: xB6NOa+fdiCkQSgTb2D3FwRMF48=
+
+Name: applet/images/chat/emoticons.gif
+SHA1-Digest: O7unam4G4bfdhbPsvRXUywJXBWE=
+
+Name: applet/images/chat/tab-strip.gif
+SHA1-Digest: Ne/Sj+2nvJZBII3GkZkyC/cKGAw=
+
+Name: com/pogo/util/thin/l.class
+SHA1-Digest: pFxnbYl6hSXh0ROHW80MJaWZ6Gw=
+
+Name: applet/squelchies/sounds/crabwin.au
+SHA1-Digest: 518KTsHkr+4xS4I8JUqn+XlIUnI=
+
+Name: applet/images/premspin/bulbs.gif
+SHA1-Digest: JNe4gFxBZvskDkUvPaf5ps4kDk8=
+
+Name: applet/squelchies/images/squelchies.gif
+SHA1-Digest: qJXk/6qdeIGT7UxUwPFEZWBpres=
+
+Name: com/pogo/game/client2/chat/i.class
+SHA1-Digest: Jy60EHOzN2L3ta4xY5j0uYkuPeo=
+
+Name: com/pogo/ui2/awt/a.class
+SHA1-Digest: cY+G/IaAj4G2KDd0rujApaTZIqs=
+
+Name: com/pogo/game/client2/s.class
+SHA1-Digest: xKSWVC38H6MCQzmgvfm7rfQc0dw=
+
+Name: com/pogo/game/uitools2d/a.class
+SHA1-Digest: uEICH6AYfJt5sDOmJwf1cJm0ySM=
+
+Name: applet/squelchies/sounds/lev1.au
+SHA1-Digest: lVT5te6qmSjUbxXbNtEupfSlFh8=
+
+Name: applet/squelchies/sounds/lev2.au
+SHA1-Digest: Nn5q16YNK847IKhNYBB3FCzJtDI=
+
+Name: com/pogo/bz/esg/anim/Signal.class
+SHA1-Digest: pp7Zb+GXWu0hiqHVIcfSxmndD+I=
+
+Name: com/pogo/game/client2/guest/d.class
+SHA1-Digest: kwdRzXvvzTwAkKyIUazPfAvvmDQ=
+
+Name: com/pogo/game/client2/chat/u.class
+SHA1-Digest: HMDhs9EAVKIvfVZ5BWWA05N0rxg=
+
+Name: com/pogo/game/client2/j.class
+SHA1-Digest: Y9NqMOsu2dTTagyNqQ7YipQdwgc=
+
+Name: com/pogo/bz/esg/anim/slev/Vacuum.class
+SHA1-Digest: pSGqYgTqU3dEE9ElSWbW8vG5xSE=
+
+Name: com/pogo/game/client2/q.class
+SHA1-Digest: c2aUWEtAaUfoE8AcwXbhOW0496A=
+
+Name: applet/images/premspin/title.gif
+SHA1-Digest: 1PppqSaVh+Dx7pcYShq7ndhetyg=
+
+Name: applet/sounds/premspin/awardaol.au
+SHA1-Digest: 7LcfII8MoTBVfWI6ECJZlUEvm48=
+
+Name: com/pogo/game/client2/u.class
+SHA1-Digest: rSJPxDf3TByHI2ssj2OHln7u6SU=
+
+Name: com/pogo/bz/esg/anim/slev/Rules.class
+SHA1-Digest: LQ86GubXEHMg3x2X3/wiaifLQhI=
+
+Name: applet/squelchies/sounds/match1.au
+SHA1-Digest: /iY7Kt+nrwgqFp7vd7DHXZvZ3Mo=
+
+Name: com/pogo/bz/esg/slev/f.class
+SHA1-Digest: 1Ag2xL5vcHleNWoCenMG1AzqMrU=
+
+Name: com/pogo/ui2/awt/w.class
+SHA1-Digest: R6AXd3b/VGHHdz+hdg23O0UexOg=
+
+Name: com/pogo/bz/esg/anim/slev/Vac.class
+SHA1-Digest: MYx9w6Uyb1qsLDuViSBkI4wNi+s=
+
+Name: com/pogo/bz/esg/anim/Flipbook.class
+SHA1-Digest: rLWyGEzJ8qTZnhvBRKhTqVymoDo=
+
+Name: applet/squelchies/sounds/runaway1.au
+SHA1-Digest: HHzxdYpdhdEbmBnZzl5AEUMA650=
+
+Name: applet/squelchies/images/Lineright.gif
+SHA1-Digest: sSVpSAmFpHPw14SY5fQv+jigZUQ=
+
+Name: applet/squelchies/images/squestrip4.gif
+SHA1-Digest: ZsJeqGj8fdCfZhBL3vWhJiqzKR4=
+
+Name: com/pogo/game/client2/guest/c.class
+SHA1-Digest: MEskkOrEhJO0iQHCBLOJ0RVzfEo=
+
+Name: com/pogo/external/util/b.class
+SHA1-Digest: EzmrD6qp6Sg+Qz3BVM8a0hz5iLo=
+
+Name: com/pogo/game/uitools/image/c.class
+SHA1-Digest: CSUr+rVD1jh4B7RdCUKKQu5ndrM=
+
+Name: com/pogo/bz/esg/slev/e.class
+SHA1-Digest: y6TDSL+g9Yt3/v/l4LC4LwVKbCc=
+
+Name: com/pogo/game/uitools/image/e.class
+SHA1-Digest: km7AVrLmlK74wscAHU3lJF/vETo=
+
+Name: com/pogo/game/client2/comm/a.class
+SHA1-Digest: 3XnBX0qzCaNxmOqboFe8ntoM3GE=
+
+Name: com/pogo/game/client2/external/b.class
+SHA1-Digest: 6xlAz3HYmlTunxpBV83KbsLzDBo=
+
+Name: com/pogo/ui/anim/a.class
+SHA1-Digest: 1zAOhl2pRu+d0Sawv3eDEgBuMRM=
+
+Name: com/pogo/game/uitools/sprite/n.class
+SHA1-Digest: 50UdS4vPI2oWxUIH10dOHryxvek=
+
+Name: com/pogo/bz/esg/util/m.class
+SHA1-Digest: AIq7Ntwu2A+WM15mnMEgNQ+T1xQ=
+
+Name: applet/squelchies/images/round-numbers.gif
+SHA1-Digest: hGO8ArpaGrnNwqHZLj03m6gGGJg=
+
+Name: com/pogo/game/client2/external/avatar/a.class
+SHA1-Digest: ro9rXX+nD0vVwyBzoTJLuf/pOu0=
+
+Name: com/pogo/game/uitools/badge/e.class
+SHA1-Digest: 0ccOFNTtYc/vke23a4K2pMSNFoo=
+
+Name: com/pogo/bz/esg/anim/slev/DNABomb.class
+SHA1-Digest: D/ccSLorMM6Rimmfy1Cx82WhSsw=
+
+Name: com/pogo/bz/esg/anim/slev/Highlight.class
+SHA1-Digest: +zQMSh0x1sJXBtxkMSS+V+aEB48=
+
+Name: com/pogo/bz/esg/anim/Collider.class
+SHA1-Digest: xVGEEpgdmMQ2vaF0DhwDq5o/m78=
+
+Name: com/pogo/util/thin/i.class
+SHA1-Digest: 1eNXoW04CWbhg0pMUzpPhLGQOVw=
+
+Name: com/pogo/game/uitools/sprite/i.class
+SHA1-Digest: l3ug8/BUhyQr8uqlidNeMtA+14Y=
+
+Name: com/pogo/game/client2/t.class
+SHA1-Digest: Wazqhwqm+0lkZYhapE0rbEmeXyk=
+
+Name: com/pogo/game/client2/b.class
+SHA1-Digest: bp+sKyIB5zc+OKlA039apkFlCVE=
+
+Name: com/pogo/game/client2/external/avatar/b.class
+SHA1-Digest: DLzUcULqw7VcAeeMkwcX0d2EE5M=
+
+Name: com/pogo/bz/esg/anim/slev/BonusGame.class
+SHA1-Digest: bvJT+kDEvvuv0zOdBLdO/Il4mM8=
+
+Name: com/pogo/game/client2/comm/c.class
+SHA1-Digest: qyDzQPEXXun0pDEeDtLKNeCFe14=
+
+Name: com/pogo/bz/esg/util/d.class
+SHA1-Digest: nzjaHXh6Au5nJ97UvUdNQ1ASfrc=
+
+Name: com/pogo/game/client2/chat/p.class
+SHA1-Digest: LUV05m0cY6225Jqk7iL8bZqlbg0=
+
+Name: com/pogo/util/applet/b.class
+SHA1-Digest: hmS7t5xOM83Fxic3eDCZrIuNGqQ=
+
+Name: com/pogo/game/client2/chat/g.class
+SHA1-Digest: yBhtRT2KsYQNRaXc2mZud5yJSqc=
+
+Name: com/pogo/game/client2/chat/t.class
+SHA1-Digest: bvReigIK1h51I8whq408tgADtSk=
+
+Name: com/pogo/bz/esg/util/j.class
+SHA1-Digest: JZosNtjszcsbft0WnovzmMZc0SQ=
+
+Name: applet/images/avatar/loading-65.gif
+SHA1-Digest: qnS4VIl/a4VN9HpUTW07MVLt0xE=
+
+Name: com/pogo/besl/thin/avatar/j.class
+SHA1-Digest: TvXOauIVrD11VHD/oJvD7uQWSrM=
+
+Name: com/pogo/game/client/a.class
+SHA1-Digest: ALJfOEo5Gkwp0X3wLLMnkyWFaLs=
+
+Name: com/pogo/util/thin/f.class
+SHA1-Digest: t+uRXN+9HW94k5FM6jEofZEbqdA=
+
+Name: com/pogo/bz/esg/anim/Digits.class
+SHA1-Digest: m0HCHrPfAhVQuP6n8b+mYLr5B7s=
+
+Name: com/pogo/game/client2/f.class
+SHA1-Digest: wiBfzKrfuxT0hDH3/Zaf6p8xeUY=
+
+Name: applet/squelchies/images/bucketnumbers.gif
+SHA1-Digest: L8/+HHQDIFm+XxkRv7ZbLQ031b0=
+
+Name: com/pogo/bz/esg/anim/MemoryMonitor.class
+SHA1-Digest: lyEXxyARHxybmHIEEPdZeERyGvo=
+
+Name: applet/sounds/silence.au
+SHA1-Digest: Yc/hoib0mvXNb878izEcaX7oiwM=
+
+Name: applet/squelchies/sounds/onho2.au
+SHA1-Digest: UKNfjJIQklWJMaEdNclwvyH6nTo=
+
+Name: com/pogo/game/client2/chat/d.class
+SHA1-Digest: KobXPR0qiGB+jCDoy6G6qqchvpc=
+
+Name: com/pogo/game/uitools/image/a.class
+SHA1-Digest: 5Lw9mfOkQ98HEoABdg4PuRtSgC0=
+
+Name: com/pogo/game/uitools/sprite/m.class
+SHA1-Digest: 1n826WpIkNvpXztO7NBesIFiCOk=
+
+Name: com/pogo/bz/esg/anim/slev/SlaveSeeker.class
+SHA1-Digest: G/0/WDZgUvJ1jY/wnuAjheVxEps=
+
+Name: com/pogo/game/client2/external/m.class
+SHA1-Digest: +mE7FB34kPt8f7Y6TNb7f+f1aTs=
+
+Name: com/pogo/game/uitools/badge/f.class
+SHA1-Digest: QQ6tOw/+dULRyBlmWdTyQjO/mcA=
+
+Name: applet/sounds/premspin/prizeaward.au
+SHA1-Digest: npDOso4pi6rXR+6vj3P/jU/xghY=
+
+Name: com/pogo/game/uitools/sprite/b.class
+SHA1-Digest: Df1aJRceZlHQ9Hh8TdHND77PwLU=
+
+Name: applet/images/chat/background-fade.gif
+SHA1-Digest: L7G5OP+bYM9lqbaRuHJW81P2GAk=
+
+Name: applet/squelchies/sounds/bonus.au
+SHA1-Digest: uiL9waVcAQAcofO8FyS5+3llj20=
+
+Name: com/pogo/game/client2/guest/j.class
+SHA1-Digest: Gr9yJwHmejQ/l2+/z4WhulV3yK4=
+
+Name: applet/images/premspin/left-antenna.gif
+SHA1-Digest: iUF3VP4Q40Q0lFAtGCWZeqLTr9c=
+
+Name: com/pogo/util/applet/c.class
+SHA1-Digest: x9X+V31tZe8dGH9+Cce6mJrOOjU=
+
+Name: com/pogo/external/psi/Services.class
+SHA1-Digest: DH9Zh2y6yMEhP68sE6cP/ywCvjE=
+
+Name: com/pogo/game/client2/comm/b.class
+SHA1-Digest: E6w42Zt9cn5KBYRk0+Jfq2MFhSE=
+
+Name: com/pogo/game/spinner/a.class
+SHA1-Digest: LMBTACimu1faTyM3pUtMBlX5VUc=
+
+Name: applet/squelchies/sounds/holycow1.au
+SHA1-Digest: VTQ+R8xN25svMqxy3b2+PhaJbu8=
+
+Name: com/pogo/game/uitools/sprite/h.class
+SHA1-Digest: /rEPNRCyh7bT23C43TuY9ZDPQYo=
+
+Name: com/pogo/bz/esg/util/h.class
+SHA1-Digest: TiSQRte59AZmggMMG6Vp/f2DldM=
+
+Name: com/pogo/game/uitools/sprite/l.class
+SHA1-Digest: BksT1vsWrVHL7RdKD/EK4aak/uY=
+
+Name: applet/squelchies/images/squestrip5.gif
+SHA1-Digest: qOGTOBS7GWYbnWVlMql1SFSyNuk=
+
+Name: com/pogo/game/uitools/sprite/e.class
+SHA1-Digest: m7p9Ge4C1p7P9Yil65yjJbyCYjY=
+
+Name: com/pogo/ui2/awt/e.class
+SHA1-Digest: liByC74xYBsaZDY7qUsqBZQJzYA=
+
+Name: applet/sounds/premspin/blnc.au
+SHA1-Digest: 1EuUoIP541HJYz1GWPURis90ngA=
+
+Name: applet/squelchies/sounds/runaway2.au
+SHA1-Digest: eOU0HZHtuzmay2lLGoU5/PGXcbw=
+
+Name: applet/squelchies/sounds/checkbox.au
+SHA1-Digest: bLwQtfXVNz0IbZHv84RNMxC0i5c=
+
+Name: com/pogo/ui2/awt/ad.class
+SHA1-Digest: nDwDeoFFC+i3VIwAA40Urf69Qi4=
+
+Name: com/pogo/external/page/d.class
+SHA1-Digest: WcNMUeOQhlfN31fv2+uh2OS0TW8=
+
+Name: com/pogo/ui2/awt/f.class
+SHA1-Digest: 6lBdAq40omZ2PeBFOw7YJGf0DZ8=
+
+Name: applet/images/badges/medals.gif
+SHA1-Digest: QDTnzd4U7f+L79nlyvz1em0vuJA=
+
+Name: applet/squelchies/images/piece_hoover02.gif
+SHA1-Digest: pobMG8oZqDXM3QRpQBuD/vI5HvA=
+
+Name: com/pogo/bz/esg/anim/Block.class
+SHA1-Digest: rAU8MCyLxnMms6za6nb24b1taE4=
+
+Name: com/pogo/bz/esg/sprite/f.class
+SHA1-Digest: sKQRGYqJWkB8QTxYe+us5Wdin/w=
+
+Name: applet/squelchies/sounds/addown.au
+SHA1-Digest: e37AKBBCbuUbUZT6naUQ4EHwvhU=
+
+Name: com/pogo/bz/esg/util/WrapperImpl102.class
+SHA1-Digest: 6ek92rFHrohMS0g9bBFZ/IetrcU=
+
+Name: com/pogo/game/client2/squelchies/SquelchiesApplet.class
+SHA1-Digest: KhKjrIdqduAK3WB0zzVk6+RRGpo=
+
+Name: applet/squelchies/images/piece_whirlwind02.gif
+SHA1-Digest: JqhfTYrKsqWgdLU7SxsfLUKTN5E=
+
+Name: com/pogo/game/client2/external/k.class
+SHA1-Digest: yfWGaMqTsy6CnpZlPivYBVecm6w=
+
+Name: com/pogo/util/applet/j.class
+SHA1-Digest: PpOTgh1zzuJ1FsiATORMh5r29GE=
+
+Name: com/pogo/bz/esg/util/i.class
+SHA1-Digest: KsjXv2jmQmFwePEu1M98oAhbR2U=
+
+Name: com/pogo/util/applet/h.class
+SHA1-Digest: uySTS4+4X/oQ649LvKa0f86Jrj8=
+
+Name: com/pogo/util/applet/g.class
+SHA1-Digest: WCc42U4EUTFgxbWW2gTpeGyhQYU=
+
+Name: com/pogo/besl/thin/avatar/n.class
+SHA1-Digest: qlZM9P1QaeiIFXlKuyufNCbGdnU=
+
+Name: com/pogo/bz/esg/anim/slev/AirLock.class
+SHA1-Digest: YgKZP8ZfyfxlQktxL9ifcUsUoZA=
+
+Name: com/pogo/bz/esg/anim/slev/WinInd.class
+SHA1-Digest: iqGt+Qjbvq8J+JkKnCcUDMHViTY=
+
+Name: applet/squelchies/images/checkbox-disabled.gif
+SHA1-Digest: Nj9EElW/+FMakmPjDjyzvmbbObg=
+
+Name: applet/sounds/premspin/spintokens.au
+SHA1-Digest: Bc36/SzRBYAu1fltThKl7UXCB94=
+
+Name: applet/squelchies/images/Lineleft.gif
+SHA1-Digest: ujoCD4REXiHXDyVMLo/upO5GHU4=
+
+Name: com/pogo/game/client2/shell/a.class
+SHA1-Digest: x7qLpAfloM5/TZTQXsQIMaQ4u3Y=
+
+Name: com/pogo/game/uitools/sprite/o.class
+SHA1-Digest: UBkzm9fKFAFfUwO2kNsVcH8uC1E=
+
+Name: com/pogo/ui2/awt/anim/c.class
+SHA1-Digest: sl/ksECm2biMu6D+sdMZZslHKaA=
+
+Name: com/pogo/bz/esg/util/b.class
+SHA1-Digest: dT6jkSuj1OFKj93wn8SuiVLeFVY=
+
+Name: com/pogo/bz/esg/anim/Motion.class
+SHA1-Digest: Q5hSTGvMEeKJpCXSLmlKanbBByQ=
+
+Name: applet/squelchies/sounds/ohno2.au
+SHA1-Digest: 3y7tBMi/2IHDpXbGHRn/G9q+Ccg=
+
+Name: applet/squelchies/images/coin.gif
+SHA1-Digest: v3pubYhCgCFY/K5n/t5swD2W/7o=
+
+Name: applet/squelchies/images/checkbox-enabled.gif
+SHA1-Digest: CqKhwjUNnNO9N4EGnWpq7nCQde8=
+
+Name: applet/images/badges/avatarminighost.gif
+SHA1-Digest: d0eqi3MXnQO6jeQVIsScDb0jPRc=
+
+Name: applet/squelchies/sounds/cyclone.au
+SHA1-Digest: 7wp8eBfRdPuFkY04uC693za+UjI=
+
+Name: com/pogo/game/client2/x.class
+SHA1-Digest: 4hJ4boCoPTdfd5TFmqvGwR5FWQ4=
+
+Name: com/pogo/besl/thin/avatar/b.class
+SHA1-Digest: uVHQQ9ZgntBc5SQIwYvIipBbkto=
+
+Name: com/pogo/game/client2/o.class
+SHA1-Digest: NGdJB+WWGjp+M0mQ10lBWuzFbBM=
+
+Name: com/pogo/util/applet/d.class
+SHA1-Digest: iXwGLWkpGbQc4Wqab+FRxCre2fk=
+
+Name: com/pogo/game/client2/chat/o.class
+SHA1-Digest: VgMvZ9KFay2ubcR1hK3h4QxxenM=
+
+Name: com/pogo/bz/esg/anim/Cutter.class
+SHA1-Digest: h4N8MYNICelX+gLQxCw/2kqdsZM=
+
+Name: applet/squelchies/sounds/bounce.au
+SHA1-Digest: 7R473mbruupK5XJaAGkKt9+4fuY=
+
+Name: com/pogo/ui2/awt/j.class
+SHA1-Digest: ehkijRlmzfOgQr526AMkD/UekQ0=
+
+Name: com/pogo/game/client2/ad.class
+SHA1-Digest: 7gvm+BeECZAeetzV7q40Ozbw8O8=
+
+Name: applet/squelchies/images/chestgems.jpg
+SHA1-Digest: 4epmw9HjmsOZnL0fB9GtRTJ7akQ=
+
+Name: com/pogo/game/client2/guest/b.class
+SHA1-Digest: aairOVYi+xHYsFoVu2cAclHmz8s=
+
+Name: applet/squelchies/images/squestrip1.gif
+SHA1-Digest: XvNkD2syrxVEd7R4SdMRGhIQU2k=
+
+Name: com/pogo/bz/esg/anim/Props.class
+SHA1-Digest: c0Mz/iNIURRqzYpn12RZl2C3zeI=
+
+Name: applet/squelchies/images/fish.gif
+SHA1-Digest: eqEsd8saVUwq4iCxbFSc07+cAlI=
+
+Name: com/pogo/ui2/awt/d.class
+SHA1-Digest: axLlyHa8teaJ8O0skbXoEPq6nFs=
+
+Name: com/pogo/bz/esg/util/f.class
+SHA1-Digest: /wFR0w96Dbghrug3ZlVbBANhSVw=
+
+Name: com/pogo/bz/esg/sprite/g.class
+SHA1-Digest: fA0js3yeY7Zi7gjYXQ5XA9Qrk2U=
+
+Name: com/pogo/game/uitools/sprite/g.class
+SHA1-Digest: JYQ2U4it99clESlikrMSifi5RnE=
+
+Name: com/pogo/bz/esg/util/AppletFrame102.class
+SHA1-Digest: K2Sbo7RLMf/szk2LoBt+7nwgicY=
+
+Name: com/pogo/game/client2/guest/e.class
+SHA1-Digest: CBsvq2ltfdB0ez/hZNMJXS1IDYM=
+
+Name: com/pogo/game/client2/ah.class
+SHA1-Digest: Kn7Z1Ke3AuJ05SezJRJqkm+0DPU=
+
+Name: applet/images/premspin/screen.gif
+SHA1-Digest: F/AQi3t5LxFXxs9NZYmPIta370Q=
+
+Name: applet/squelchies/sounds/charge1.au
+SHA1-Digest: 0HtPhXrFtywl+2cJeHbBEXAXXHk=
+
+Name: applet/squelchies/sounds/blowout.au
+SHA1-Digest: 9seBDqkCeNP5WQ7/RSodg87M0P4=
+
+Name: com/pogo/bz/esg/slev/a.class
+SHA1-Digest: FbyeXDdNZJ086aG3l95CilbwJx0=
+
+Name: applet/squelchies/sounds/gulp.au
+SHA1-Digest: 6HWDnkuud02mGSwMpEpDENRS9NI=
+
+Name: applet/squelchies/sounds/matchchain2.au
+SHA1-Digest: yuqu6oJGpQrJcGellI124BEoOXU=
+
+Name: applet/squelchies/sounds/charge3.au
+SHA1-Digest: NmWIkO3DcW0+rfo7fwPpHCJqAw4=
+
+Name: applet/images/premspin/left-horn.gif
+SHA1-Digest: wWvFA6H5hlmVvVBYVFs3znQwvFE=
+
+Name: com/pogo/bz/esg/anim/Clicker.class
+SHA1-Digest: LYDbQEjebk1bP40dj0bD86WN0Lo=
+
+Name: applet/images/premspin/right-tube.gif
+SHA1-Digest: vTAbMe+Q5S3ftQkRzxN/MjizT7M=
+
+Name: com/pogo/external/psi/b.class
+SHA1-Digest: 6a5zRMF6Ue58pceEL4zpUIffcYU=
+
+Name: applet/squelchies/sounds/royalintro.au
+SHA1-Digest: Eg40ezpV2JEb6322ZiGVdr0S/z0=
+
+Name: com/pogo/game/client2/h.class
+SHA1-Digest: uVOw0Gtsx5f9CUNaXxxBnRsMkEg=
+
+Name: applet/squelchies/sounds/getem6.au
+SHA1-Digest: aa8y9oIr6iNXJv6k4DlwTv124Jw=
+
+Name: com/pogo/bz/esg/anim/WordWrap.class
+SHA1-Digest: WWBbX8RsuMdXDuJ53r2TaRpTscA=
+
+Name: com/pogo/util/thin/b.class
+SHA1-Digest: Cnn11UVTBRudqG4lKijUPpJFUUI=
+
+Name: com/pogo/ui2/awt/anim/e.class
+SHA1-Digest: riBb+RWpyxubAL9tZUxdVuCS6Sk=
+
+Name: applet/squelchies/images/background.jpg
+SHA1-Digest: 67GCTciKgEYilDCZ2ChcZWzPnqQ=
+
+Name: com/pogo/game/client2/l.class
+SHA1-Digest: vLdUk4GJzUIHVZNfNfyJYbv+IrU=
+
+Name: com/pogo/bz/esg/util/c.class
+SHA1-Digest: rCyxztqj7GgZ4Qgz/ZuKxwyJeOU=
+
+Name: com/pogo/game/client2/external/GameHostApplet.class
+SHA1-Digest: bQ1ghp6BfM4cRgNcs+vVUYD81TY=
+
+Name: applet/squelchies/sounds/match.au
+SHA1-Digest: 3no4z7pRAxNYel8ew/g/aYa+e9E=
+
+Name: com/pogo/game/client2/z.class
+SHA1-Digest: 7rr/jWVB+ilyJJwJeffy2+e7H3U=
+
+Name: com/pogo/util/thin/h.class
+SHA1-Digest: g/aMzm4miBlUYbxoUtplTMBKPbA=
+
+Name: com/pogo/ui2/awt/ac.class
+SHA1-Digest: OXVNQczfkaoYqrqJKoSWwSKnw+c=
+
+Name: com/pogo/ui2/awt/r.class
+SHA1-Digest: 8N0JVNBwTi39ZZnaELlTFMRMQto=
+
+Name: com/pogo/game/client2/n.class
+SHA1-Digest: SmjjtA08gN9LYZLKi9lNWIHCswg=
+
+Name: applet/squelchies/images/overlay-anchor.gif
+SHA1-Digest: nt9f23hLg8+8llWzSXi/85gPumw=
+
+Name: applet/squelchies/sounds/suckin.au
+SHA1-Digest: 9HeD8vs7Wgk+dINUgeqeU7Y2piM=
+
+Name: com/pogo/ui2/awt/aj.class
+SHA1-Digest: f6QIK08jmrLUNImuojw2kO1X8hc=
+
+Name: com/pogo/util/applet/e.class
+SHA1-Digest: sgyU/y8vQsJniE44WdV1/3bYl0E=
+
+Name: com/pogo/bz/esg/anim/Image.class
+SHA1-Digest: AXlIlL8ljPF78n8sKtV8vXvmNMI=
+
+Name: applet/squelchies/images/squestrip3.gif
+SHA1-Digest: FbiLg64qfSLBkgi7WaYM+GlNylc=
+
+Name: com/pogo/besl/thin/avatar/e.class
+SHA1-Digest: FpkdqHPOD/CTQVO6LlCn3rHppgw=
+
+Name: applet/squelchies/sounds/holycow2.au
+SHA1-Digest: 9ibtl9gAAxuz7K2/02gkV68YTJw=
+
