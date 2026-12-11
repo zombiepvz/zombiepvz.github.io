@@ -57,4 +57,8 @@ Your browser cannot run the applet.</cheerpj-applet></div>
 function blocked(u){try{var x=new URL(u,location.href);return x.origin!==location.origin||x.pathname.indexOf('/exhibit/')===0;}catch(e){return false;}}
 var _open=window.open;window.open=function(u,t,f){if(u&&blocked(u)){console.warn('Blocked window.open',u);return null;}return _open.apply(window,arguments);};
 if(window.navigation){navigation.addEventListener('navigate',function(e){if(e.cancelable&&blocked(e.destination.url)){console.warn('Blocked navigation to',e.destination.url);e.preventDefault();}});}
+// The games look up a 'pagenavigatorObj' object on the web page (ads, help pages, game-over notices).
+// CheerpJ throws an uncaught ArrayIndexOutOfBoundsException when it is missing, which kills the game's loader.
+// Provide it, with every method doing nothing.
+(function(){var o={};['showSponsor','showPageBannerAd','showPageBannerPause','showIntermission','showGame','showChatHelp','showHelp','showCustomPage','showPlayerInfo','sendGuestPass','showGuestRegistration','showCashIn','showPageWithIncludedPageCode','showChatUrl','showGameAccessRenew','showGameAccessStore','showPrizeConfirm','showVirtualPrizePage','showAddFriend','launchGame','showPremiumInfo','showEmoticonInfo','showPrivateChatInfo','showServerEventPopup','showHighScores','showGiftPurchase','showGiftOpen','showGiftView','showChatPrivacySettings','notifyGameOver','closeAppletWindow','openBBBox'].forEach(function(n){o[n]=function(){console.log('PageNavigator.'+n,Array.prototype.slice.call(arguments));return true;};});window.pagenavigatorObj=o;})();
 cheerpjInit();</script></body></html>
