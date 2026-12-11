@@ -2,7 +2,7 @@
 <script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
 <style>body{margin:0;background:#111;color:#bbb;font-family:sans-serif;text-align:center}h1{font-size:16px;margin:10px}#wrap{display:inline-block;background:#000}</style></head><body>
 <h1>Hangman Hijinks</h1><div id="wrap">
-<cheerpj-applet codebase="/v/19.1.0.35/applet/hangman/" archive="v/19.1.0.35/applet/hangman/hangman-en_US-original.jar" code="com.pogo.game.client2.hangman.HangmanApplet" width="776" height="430">
+<cheerpj-applet codebase="/v/19.1.0.35/applet/hangman/" archive="hangman-en_US-original.jar" code="com.pogo.game.client2.hangman.HangmanApplet" width="776" height="430">
 <param name="ahst" value="game3.pogo.com">
 <param name="anam" value="Food &amp; Cooking">
 <param name="apid" value="">
@@ -54,4 +54,9 @@
 <param name="useLiveConnect" value="false">
 <param name="width" value="776">
 Your browser cannot run the applet.</cheerpj-applet></div>
-<script>cheerpjInit();</script></body></html>
+<script>
+// The old games call pogo.com pages (ads, error pages, 'close page'). A browser would leave this page; ignore those.
+function blocked(u){try{var x=new URL(u,location.href);return x.origin!==location.origin||x.pathname.indexOf('/exhibit/')===0;}catch(e){return false;}}
+var _open=window.open;window.open=function(u,t,f){if(u&&blocked(u)){console.warn('Blocked window.open',u);return null;}return _open.apply(window,arguments);};
+if(window.navigation){navigation.addEventListener('navigate',function(e){if(e.cancelable&&blocked(e.destination.url)){console.warn('Blocked navigation to',e.destination.url);e.preventDefault();}});}
+cheerpjInit();</script></body></html>
