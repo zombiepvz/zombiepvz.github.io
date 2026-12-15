@@ -61,7 +61,4 @@ if(window.navigation){navigation.addEventListener('navigate',function(e){if(e.ca
 // Provide it, with every method doing nothing.
 (function(){var o={};['showSponsor','showPageBannerAd','showPageBannerPause','showIntermission','showGame','showChatHelp','showHelp','showCustomPage','showPlayerInfo','sendGuestPass','showGuestRegistration','showCashIn','showPageWithIncludedPageCode','showChatUrl','showGameAccessRenew','showGameAccessStore','showPrizeConfirm','showVirtualPrizePage','showAddFriend','launchGame','showPremiumInfo','showEmoticonInfo','showPrivateChatInfo','showServerEventPopup','showHighScores','showGiftPurchase','showGiftOpen','showGiftView','showChatPrivacySettings','notifyGameOver','closeAppletWindow','openBBBox'].forEach(function(n){o[n]=function(){console.log('PageNavigator.'+n,Array.prototype.slice.call(arguments));return true;};});window.pagenavigatorObj=o;})();
 cheerpjInit();
-// Diagnostic: ask the running Java for a thread dump (shows up in the browser console).
-async function pogoDump(){try{var lib=await cheerpjRunLibrary('/app/v/19.1.0.28/applet/piratesgold/piratesgold-en_US.jar');var W=await lib.pogo.W;await W.dump();}catch(e){console.error('pogo dump failed',e);}}
-setTimeout(pogoDump,25000);
 </script></body></html>
